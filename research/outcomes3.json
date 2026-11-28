@@ -1,0 +1,397 @@
+[
+ {
+  "id": "stevediekmann",
+  "name": "Steve Diekmann",
+  "status": "found",
+  "category": "Other",
+  "headline": "D-III record holder (37.3 ppg); earned an MBA from the University of Chicago",
+  "details": "Two-time All-American and two-time Academic All-American whose 1994-95 scoring average remains the NCAA Division III single-season record; inducted into the Grinnell Athletics Hall of Fame in 2014. Graduated with an economics degree and later earned an M.B.A. from the University of Chicago; still plays recreationally, including with a prison-ministry team at San Quentin.",
+  "pro_career": null,
+  "sources": [
+   {
+    "title": "Grinnell Athletics Hall of Fame: Steve Diekmann",
+    "url": "https://pioneers.grinnell.edu/honors/grinnell-college-athletics-hall-of-fame/steve-diekmann/74"
+   },
+   {
+    "title": "Hall of Famers (Grinnell College)",
+    "url": "https://www.grinnell.edu/news/hall-famers"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "bobbylong",
+  "name": "Bobby Long",
+  "status": "found",
+  "category": "Pro Basketball",
+  "headline": "Played pro in Germany (Rattelsdorf Independents)",
+  "details": "After graduating in 2009, Long signed to play professionally in Germany with the Rattelsdorf Independents, reporting averages of 27.8 points and more than five 3-pointers per game. In a 2010 interview he said he expected to return to Germany; later career not found.",
+  "pro_career": "Germany - Rattelsdorf Independents (c. 2009-10)",
+  "sources": [
+   {
+    "title": "Scarlet & Black article on Grinnell alumni playing pro",
+    "url": "https://thesandb.com/?p=18758"
+   },
+   {
+    "title": "KP2 World blog interview (April 2010)",
+    "url": "https://kp2world.blogspot.com/2010/04"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "julianmarx",
+  "name": "Julian Marx",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "Finished his Grinnell career in 2017 as the program's all-time free-throw percentage leader (89.1%); RealGM lists him as undrafted (2017). No post-college career information found.",
+  "pro_career": null,
+  "sources": [
+   {
+    "title": "RealGM: Julian Marx",
+    "url": "https://basketball.realgm.com/player/Julian-Marx/NCAA/78349"
+   }
+  ],
+  "confidence": "low"
+ },
+ {
+  "id": "gabegarcia",
+  "name": "Gabe Garcia",
+  "status": "found",
+  "category": "Current Player",
+  "headline": "Current player",
+  "details": "Current Grinnell guard (class of 2027); two-time first-team All-Midwest Conference and joined the program's 1,000-point club in November 2025.",
+  "pro_career": null,
+  "sources": [
+   {
+    "title": "Garcia joins 1,000-point club",
+    "url": "https://pioneers.grinnell.edu/news/2025/11/19/mens-basketball-grinnells-gabe-garcia-joins-1-000-point-club-in-loss-at-wartburg.aspx"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "kyseanjohnson",
+  "name": "Ky-Sean Johnson",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "Became the 27th Pioneer to reach 1,000 career points (2018). No post-college career information found.",
+  "pro_career": null,
+  "sources": [
+   {
+    "title": "Johnson hits 1,000-point milestone",
+    "url": "https://pioneers.grinnell.edu/news/2018/11/20/mens-basketball-pioneers-tie-ncaa-3-point-mark-johnson-hits-1-000-point-milestone-in-loss-at-central.aspx"
+   }
+  ],
+  "confidence": "low"
+ },
+ {
+  "id": "johnmusser",
+  "name": "John Musser",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "Inducted into the Grinnell Athletics Hall of Fame in 1995; set school records for points and rebounds. No information found about his career after Grinnell.",
+  "pro_career": null,
+  "sources": [
+   {
+    "title": "Grinnell Athletics Hall of Fame: John Musser",
+    "url": "https://pioneers.grinnell.edu/honors/grinnell-college-athletics-hall-of-fame/john-musser/57"
+   }
+  ],
+  "confidence": "low"
+ },
+ {
+  "id": "mikeschmidt",
+  "name": "Mike Schmidt",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "No reliable public information found about his career after Grinnell.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "johnhaigh",
+  "name": "John Haigh",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "No reliable public information found about his career after Grinnell.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "bobmusser",
+  "name": "Bob Musser",
+  "status": "found",
+  "category": "Business/Finance",
+  "headline": "Corporate controller of Mobil Oil (1988); Grinnell Hall of Famer",
+  "details": "Co-captained Grinnell's 1961-62 Midwest Conference champions and was inducted into the Grinnell Athletics Hall of Fame in 1995. After Grinnell he attended M.I.T., worked in Nigeria for the Ford Foundation, then joined Mobil Oil, becoming its corporate controller in 1988.",
+  "pro_career": null,
+  "sources": [
+   {
+    "title": "Grinnell Athletics Hall of Fame: Robert Musser",
+    "url": "https://pioneers.grinnell.edu/honors/grinnell-college-athletics-hall-of-fame/robert-musser/61"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "paulnordlund",
+  "name": "Paul Nordlund",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "No reliable public information found about his career after Grinnell.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "matthewbrown",
+  "name": "Matthew Brown",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "Common name; no source tying a Matthew Brown to Grinnell basketball and a later career was found.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "jimniemeyer",
+  "name": "Jim Niemeyer",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "No reliable public information found about his career after Grinnell.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "aaronlevin",
+  "name": "Aaron Levin",
+  "status": "found",
+  "category": "Coaching",
+  "headline": "College basketball coach; assistant at Illinois Wesleyan (formerly Grinnell assistant)",
+  "details": "After graduating in 2014 with an English degree, Levin coached high school basketball in the Bronx (Lehman HS) and Chicago (Taft HS), then returned to Grinnell in 2018 as an assistant men's basketball coach and assistant strength and conditioning coordinator. As of 2024-25 he was in his fourth season as an assistant coach at Illinois Wesleyan.",
+  "pro_career": null,
+  "sources": [
+   {
+    "title": "Grinnell coaches bio: Aaron Levin",
+    "url": "https://pioneers.grinnell.edu/sports/mens-basketball/roster/coaches/aaron-levin/681"
+   },
+   {
+    "title": "Illinois Wesleyan coaches bio: Aaron Levin",
+    "url": "https://www.iwusports.com/sports/mens-basketball/roster/coaches/aaron-levin/1874"
+   },
+   {
+    "title": "HoopDirt: Levin returning to Grinnell as assistant",
+    "url": "https://hoopdirt.com/?p=41861"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "adamphillips",
+  "name": "Adam Phillips",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "Scored a career-high 41 points vs. Monmouth in 2022; RealGM lists him as an unrestricted free agent with no pro team. No post-college career information found.",
+  "pro_career": null,
+  "sources": [
+   {
+    "title": "RealGM: Adam Phillips",
+    "url": "https://basketball.realgm.com/player/Adam-Phillips/Summary/154784"
+   }
+  ],
+  "confidence": "low"
+ },
+ {
+  "id": "keithchamberlain",
+  "name": "Keith Chamberlain",
+  "status": "found",
+  "category": "Pro Basketball",
+  "headline": "Played pro in Germany, Latvia and Turkey; drafted into the NBA D-League",
+  "details": "The 6-9 forward (class of 2008) played professionally in Germany, Latvia (BK Jelgava, 2012-13) and Turkey (Hacettepe). He was picked in the 4th round of the 2013 D-League draft by the Austin Toros (Spurs affiliate) and later played 5 games for the Reno Bighorns in 2014 under fellow Grinnellian Dave Arseneault Jr.",
+  "pro_career": "Germany; Latvia - BK Jelgava (2012-13); Turkey - Hacettepe; NBA D-League - Austin Toros draftee (2013), Reno Bighorns (2014)",
+  "sources": [
+   {
+    "title": "D3hoops: Grinnell alum gets drafted into D-League",
+    "url": "https://www.d3hoops.net/seasons/men/2013-14/contrib/20131108m3mgg2"
+   },
+   {
+    "title": "RealGM: Keith Chamberlain",
+    "url": "https://basketball.realgm.com/player/Keith-Chamberlain/Summary/43756"
+   },
+   {
+    "title": "The System Goes Pro (Grinnell College)",
+    "url": "https://grinnell.edu/news/system-goes-pro"
+   },
+   {
+    "title": "Scout Basketball: Keith Chamberlain",
+    "url": "https://scoutbasketball.com/player/keith-chamberlain"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "ericwalsh",
+  "name": "Eric Walsh",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "No reliable public information found about his career after Grinnell.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "jesseney",
+  "name": "Jesse Ney",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "No reliable public information found about his career after Grinnell.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "davedorsey",
+  "name": "Dave Dorsey",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "No reliable public information found about his career after Grinnell.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "thorevenson",
+  "name": "Thor Evenson",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "No reliable public information found about his career after Grinnell.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "garsmith",
+  "name": "Gar Smith",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "No reliable public information found about his career after Grinnell.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "toddmcguire",
+  "name": "Todd McGuire",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "No reliable public information found about his career after Grinnell.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "scotthanson",
+  "name": "Scott Hanson",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "No reliable public information found about his career after Grinnell.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "dennismoss",
+  "name": "Dennis Moss",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "No reliable public information found about his career after Grinnell.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "earlpeisner",
+  "name": "Earl Peisner",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "No reliable public information found about his career after Grinnell.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "dougticus",
+  "name": "Doug Ticus",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "No reliable public information found about his career after Grinnell.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "georgemcjimsey",
+  "name": "George McJimsey",
+  "status": "found",
+  "category": "Education/Academia",
+  "headline": "History professor at Iowa State for 37 years; department chair",
+  "details": "Graduated from Grinnell in 1958 with honors in history, then went on to graduate school. He spent 37 years as an American history professor at Iowa State University, chairing the department for 10 years, and received an honorary Doctor of Humane Letters from Grinnell in 1998.",
+  "pro_career": null,
+  "sources": [
+   {
+    "title": "Obituary: George McJimsey (Grandon Funeral & Cremation Care)",
+    "url": "https://www.grandonfuneralandcremationcare.com/obituary/668414/George-McJimsey/"
+   },
+   {
+    "title": "Annals of Iowa: 'Naturalized Iowan'",
+    "url": "https://pubs.lib.uiowa.edu/annals-of-iowa/article/id/14045"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "briansamore",
+  "name": "Brian Samore",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "No reliable public information found about his career after Grinnell.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "davemussatt",
+  "name": "Dave Mussatt",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "No reliable public information found about his career after Grinnell.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ }
+]

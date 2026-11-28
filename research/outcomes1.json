@@ -1,0 +1,368 @@
+[
+ {
+  "id": "stevewood",
+  "name": "Steve Wood",
+  "status": "found",
+  "category": "Pro Basketball",
+  "headline": "Played pro for the Des Moines Heat; coached at Cornell College and Richwoods HS; law degree from Illinois",
+  "details": "Grinnell Athletics Hall of Fame inductee (2018). After Grinnell he played professionally for the Des Moines Heat, coached at Cornell College and Richwoods High School (Ill.), and graduated cum laude from the University of Illinois College of Law in 2009.",
+  "pro_career": "Des Moines Heat (USA, minor-league pro)",
+  "sources": [
+   {
+    "title": "Grinnell Athletics Hall of Fame: Steve Wood",
+    "url": "https://pioneers.grinnell.edu/honors/grinnell-college-athletics-hall-of-fame/steve-wood/97"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "edbrands",
+  "name": "Ed Brands",
+  "status": "found",
+  "category": "Pro Basketball",
+  "headline": "Played pro in Germany and Ecuador; later earned a Ph.D. in geography and taught at the University of Iowa",
+  "details": "1996 NCAA D-III scoring and 3-point champion, GTE First-Team All-American and MWC MVP; Grinnell Hall of Fame (2007). He played club basketball in northern Germany and for Club Deportivo San Jose La Salle in Guayaquil, Ecuador, then earned a Ph.D. in geography and taught science, policy and development at the University of Iowa.",
+  "pro_career": "Germany (northern German club); Ecuador (Club Deportivo San Jose La Salle, Guayaquil), late 1990s",
+  "sources": [
+   {
+    "title": "Grinnell Athletics Hall of Fame: Ed Brands",
+    "url": "https://pioneers.grinnell.edu/honors/grinnell-college-athletics-hall-of-fame/ed-brands/9"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "griffinlentsch",
+  "name": "Griffin Lentsch",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "Known for scoring an NCAA D-III-record 89 points vs. Principia (Nov. 2011) and toured Europe with a D3hoops.com All-Star team in 2012 (not pro). No post-college pro, coaching or career information found; RealGM lists him only as undrafted (2013).",
+  "pro_career": null,
+  "sources": [
+   {
+    "title": "SI: Grinnell's Griffin Lentsch scores 89 points",
+    "url": "https://www.si.com/si-wire/2011/11/23/grinnells-griffin-lentsch-scores-89-points-in-one-game"
+   },
+   {
+    "title": "RealGM: Griffin Lentsch",
+    "url": "https://basketball.realgm.com/player/Griffin-Lentsch/Bio/78362"
+   }
+  ],
+  "confidence": "low"
+ },
+ {
+  "id": "davidarseneault",
+  "name": "David Arseneault",
+  "status": "found",
+  "category": "Coaching",
+  "headline": "Head coach of Grinnell men's basketball (since 2018); former G League head coach of the Reno Bighorns",
+  "details": "David Arseneault Jr. played and then assisted at Grinnell under his father, spent two seasons as head coach of the Reno Bighorns (Sacramento Kings' G League affiliate), and succeeded his father as Grinnell head men's basketball coach in 2018; he also heads the women's golf program and holds the best career win percentage in program history.",
+  "pro_career": null,
+  "sources": [
+   {
+    "title": "Grinnell Athletics: David Arseneault Jr. bio",
+    "url": "https://pioneers.grinnell.edu/sports/mens-basketball/roster/coaches/david-arseneault-jr-/432"
+   },
+   {
+    "title": "Wikipedia: David Arseneault Jr.",
+    "url": "https://en.wikipedia.org/wiki/David_Arseneault_Jr."
+   },
+   {
+    "title": "Arseneault Jr. to take over Pioneer men's basketball",
+    "url": "https://pioneers.grinnell.edu/news/2017/10/18/arseneault-jr-to-take-over-pioneer-mens-basketball-womens-golf-programs.aspx"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "michaelhochman",
+  "name": "Michael Hochman",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "Searches did not surface a verifiable post-Grinnell career.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "patrickmaher",
+  "name": "Patrick Maher",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "Set the all-divisions NCAA single-game assists record (37) in January 2014. No post-college pro, coaching or career information found.",
+  "pro_career": null,
+  "sources": [
+   {
+    "title": "D3hoops: Maher breaks NCAA record for assists",
+    "url": "https://d3hoops.com/seasons/men/2013-14/contrib/20140106gy0rcp"
+   }
+  ],
+  "confidence": "low"
+ },
+ {
+  "id": "nickmalinowski",
+  "name": "Nick Malinowski",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "Searches did not surface a verifiable post-Grinnell career.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "zachcarlson",
+  "name": "Zach Carlson",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "Searches did not surface a verifiable post-Grinnell career.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "codyskarning",
+  "name": "Cody Skarning",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "Searches did not surface a verifiable post-Grinnell career.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "mattchalupa",
+  "name": "Matt Chalupa",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "Searches did not surface a verifiable post-Grinnell career.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "jeffboyle",
+  "name": "Jeff Boyle",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "Searches did not surface a verifiable post-Grinnell career.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "scottwilson",
+  "name": "Scott Wilson",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "Searches did not surface a verifiable post-Grinnell career.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "elliotthibbs",
+  "name": "Elliott Hibbs",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "Searches did not surface a verifiable post-Grinnell career.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "billbailey",
+  "name": "Bill Bailey",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "Searches did not surface a verifiable post-Grinnell career.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "mikespurbeck",
+  "name": "Mike Spurbeck",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "Searches did not surface a verifiable post-Grinnell career.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "terrychapko",
+  "name": "Terry Chapko",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "Searches did not surface a verifiable post-Grinnell career.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "bobburnett",
+  "name": "Bob Burnett",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "Searches did not surface a verifiable post-Grinnell career.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "tobycarlson",
+  "name": "Toby Carlson",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "Searches did not surface a verifiable post-Grinnell career.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "terryholloway",
+  "name": "Terry Holloway",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "Searches did not surface a verifiable post-Grinnell career.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "treklangenhan",
+  "name": "Trek Langenhan",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "Searches did not surface a verifiable post-Grinnell career.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "nicklundy",
+  "name": "Nick Lundy",
+  "status": "found",
+  "category": "Current Player",
+  "headline": "Current player (senior, 2026-27)",
+  "details": "Senior guard/forward from Manhattan Beach, Calif. (Mira Costa HS); 2026 CSC Academic All-District and NABC academic honoree.",
+  "pro_career": null,
+  "sources": [
+   {
+    "title": "Grinnell men's basketball roster",
+    "url": "https://pioneers.grinnell.edu/sports/mens-basketball/roster"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "johncopeland",
+  "name": "John Copeland",
+  "status": "found",
+  "category": "Medicine/Health",
+  "headline": "Physician (M.D., University of Iowa); Grinnell Athletics Hall of Fame",
+  "details": "John W. 'Mouse' Copeland '59, a nine-letter athlete who captained football and basketball, earned his medical degree at the University of Iowa with an internship in Orange County, Calif. Inducted into the Grinnell Athletics Hall of Fame in 1998.",
+  "pro_career": null,
+  "sources": [
+   {
+    "title": "Grinnell Athletics Hall of Fame: John W. Copeland",
+    "url": "https://pioneers.grinnell.edu/honors/grinnell-college-athletics-hall-of-fame/john-w-copeland/38"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "carlwarner",
+  "name": "Carl Warner",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "Searches did not surface a verifiable post-Grinnell career.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "larrykoch",
+  "name": "Larry Koch",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "Searches did not surface a verifiable post-Grinnell career.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "jordanlee",
+  "name": "Jordan Lee",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "Searches did not surface a verifiable post-Grinnell career.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "ikaikaphillip",
+  "name": "Ikaika Phillip",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "Was Hawaii's 2013-14 Gatorade Boys Basketball Player of the Year at Iolani School before Grinnell. No post-college career information found.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "jacksonleone",
+  "name": "Jackson Leone",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "Searches did not surface a verifiable post-Grinnell career.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "zacharystice",
+  "name": "Zachary Stice",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "Searches did not surface a verifiable post-Grinnell career.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "stevehowland",
+  "name": "Steve Howland",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No post-college outcome found",
+  "details": "Searches did not surface a verifiable post-Grinnell career.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ }
+]

@@ -1,0 +1,612 @@
+{
+ "researched": [
+  "aaronlevin",
+  "adamphillips",
+  "aidengilbert",
+  "andrisupitis",
+  "billbailey",
+  "billmcclintock",
+  "bobburnett",
+  "bobbylong",
+  "bobdibble",
+  "bobmusser",
+  "bobwatt",
+  "bobwinter",
+  "briansamore",
+  "budcrowl",
+  "carlwarner",
+  "chrisjacobsen",
+  "chuckpatterson",
+  "claytonkaneshiro",
+  "codyskarning",
+  "colerobertson",
+  "craigstuder",
+  "darrellscott",
+  "davedorsey",
+  "davedunlop",
+  "davemussatt",
+  "davidarseneault",
+  "davidbluder",
+  "dennisasby",
+  "dennisblyly",
+  "dennismoss",
+  "dickcrowl",
+  "dickvonmaur",
+  "dominiquebellamy",
+  "dougsauerwein",
+  "dougticus",
+  "dylanseelman",
+  "earlpeisner",
+  "edbrands",
+  "elliotthibbs",
+  "ericwalsh",
+  "frankorth",
+  "gabegarcia",
+  "garsmith",
+  "geoffjohnson",
+  "georgemcjimsey",
+  "gordonkinkead",
+  "griffinlentsch",
+  "gunnarthors",
+  "hanneskogelnik",
+  "hollandneal",
+  "ikaikaphillip",
+  "jacksonleone",
+  "jacksonqualley",
+  "jacktaylor",
+  "jacobekstrand",
+  "jeffboyle",
+  "jeffclement",
+  "jefffrantz",
+  "jeffpedersen",
+  "jesseney",
+  "jimlowry",
+  "jimmifflin",
+  "jimniemeyer",
+  "jimshaw",
+  "jimsimmons",
+  "johncopeland",
+  "johngrotberg",
+  "johnhaigh",
+  "johnmusser",
+  "johnscholz",
+  "johnsundell",
+  "jongroteluschen",
+  "jordanlee",
+  "julianmarx",
+  "kaitehuki",
+  "keithchamberlain",
+  "kenheiser",
+  "kyleparker",
+  "kyseanjohnson",
+  "larrykoch",
+  "lukeyeager",
+  "mattchalupa",
+  "matthewbrown",
+  "mattskelly",
+  "michaelhochman",
+  "mikeschmidt",
+  "mikeschwartz",
+  "mikespurbeck",
+  "nicklundy",
+  "nickmalinowski",
+  "patrickchoquette",
+  "patrickmaher",
+  "patricksimms",
+  "patwalsh",
+  "pauldelaney",
+  "paulnordlund",
+  "richardwemer",
+  "scotthanson",
+  "scottlewis",
+  "scottwilson",
+  "seancullinane",
+  "seanmurphy",
+  "stevediekmann",
+  "stevehowland",
+  "stevelogsdon",
+  "stevenordlund",
+  "stevewood",
+  "terrychapko",
+  "terryholloway",
+  "thorevenson",
+  "tobycarlson",
+  "toddmcguire",
+  "toddyoung",
+  "tomhill",
+  "treklangenhan",
+  "vinnycurta",
+  "woodypiirto",
+  "zacharystice",
+  "zachcarlson",
+  "zachrosen"
+ ],
+ "outcomes": {
+  "johngrotberg": {
+   "category": "Pro Basketball",
+   "headline": "Played pro in Germany and Luxembourg; now a pulmonary physician (Yale MD)",
+   "details": "Grinnell's all-time leading scorer (2,848 pts) and 2020 Athletics Hall of Fame inductee. After graduating in 2009 he played professionally in Germany (Bayer Giants Leverkusen, ProB, 2009-10) and Luxembourg before attending Yale School of Medicine (MD 2018). He is listed as an assistant professor of clinical medicine in pulmonary medicine at Indiana University School of Medicine.",
+   "pro_career": "Germany (Bayer Giants Leverkusen, ProB, 2009-10) and Luxembourg; about two seasons, 2009-2011",
+   "sources": [
+    {
+     "title": "Grinnell Athletics Hall of Fame - John Grotberg",
+     "url": "https://pioneers.grinnell.edu/honors/grinnell-college-athletics-hall-of-fame/john-grotberg/107"
+    },
+    {
+     "title": "Hall of Fame Class of 2020 interview: John Grotberg '09",
+     "url": "https://pioneers.grinnell.edu/news/2021/2/18/general-hall-of-fame-class-of-2020-interview-john-grotberg-09.aspx"
+    },
+    {
+     "title": "Proballers - John Grotberg",
+     "url": "https://www.proballers.com/fr/basketball/joueur/48685/john-grotberg"
+    },
+    {
+     "title": "IU School of Medicine - John Grotberg",
+     "url": "https://medicine.iu.edu/faculty/67935/grotberg-john"
+    }
+   ],
+   "confidence": "high"
+  },
+  "jeffclement": {
+   "category": "Business/Finance",
+   "headline": "NCAA D-III scoring/3-point record-setter; managing director at Principal Global Investors (real estate)",
+   "details": "Two-time NCAA Division III scoring leader who scored a then-record 77 points in a 1998 game and set NCAA 3-point records; inducted into the Grinnell Athletics Hall of Fame in 2022. He passed on playing in Europe to start his career, and his Hall of Fame profile says he works in Des Moines at Principal Global Investors as a managing director in the real estate investments group.",
+   "pro_career": null,
+   "sources": [
+    {
+     "title": "Grinnell Athletics Hall of Fame - Jeffrey T. Clement",
+     "url": "https://pioneers.grinnell.edu/honors/grinnell-college-athletics-hall-of-fame/jeffrey-t-clement/113"
+    },
+    {
+     "title": "SI Vault: Jeff Clement, Grinnell's gunner, set a Division III record with 77 points",
+     "url": "https://vault.si.com/vault/1998/03/02/jeff-clement-grinnells-gunner-set-a-division-iii-record-with-77-points-in-a-game"
+    }
+   ],
+   "confidence": "high"
+  },
+  "kaitehuki": {
+   "category": "Current Player",
+   "headline": "Current player; has also appeared for the Manawatu Jets in New Zealand's NBL",
+   "details": "Current Grinnell player from Palmerston North, New Zealand; D3hoops.com Rookie of the Year (2024) and repeat all-region selection. Scouting/stat sites list a Kai (Kairangi) Te Huki with the Manawatu Jets (Palmerston North) in the New Zealand NBL around 2024-25, during the NZ off-season; the link is likely but not confirmed by an official source.",
+   "pro_career": "Possibly New Zealand NBL (Manawatu Jets), 2024-25 - unconfirmed",
+   "sources": [
+    {
+     "title": "Grinnell roster - Kai Te Huki",
+     "url": "https://pioneers.grinnell.edu/sports/football/roster/kai-te-huki/13102"
+    },
+    {
+     "title": "Scout Basketball - Kai Te Huki",
+     "url": "https://scoutbasketball.com/player/kai-te-huki"
+    },
+    {
+     "title": "Flashscore - Kairangi Te Huki (Manawatu Jets)",
+     "url": "https://www.flashscore.com/player/te-huki-kairangi/CU27UeDF/"
+    },
+    {
+     "title": "Te Huki repeats as D3hoops.com all-region selection",
+     "url": "https://pioneers.grinnell.edu/news/2025/3/20/mens-basketball-te-huki-repeats-as-d3hoops-com-all-region-basketball-selection.aspx"
+    }
+   ],
+   "confidence": "medium"
+  },
+  "hanneskogelnik": {
+   "category": "Pro Basketball",
+   "headline": "Played pro in Austria's top league for the Arkadia Traiskirchen Lions",
+   "details": "6-7 guard and 2020 All-Midwest Conference second-team pick at Grinnell. A scouting profile that links his Grinnell stats lists him with the Arkadia Traiskirchen Lions of the Austrian Basketball Superliga/A Bundesliga in 2021-22 and 2022-23 (5.9 ppg in 21 games in 2022-23).",
+   "pro_career": "Austria - Arkadia Traiskirchen Lions (Superliga), 2021-22 to 2022-23",
+   "sources": [
+    {
+     "title": "Scout Basketball - Hannes Kogelnik",
+     "url": "https://new.scoutbasketball.com/player/hannes-kogelnik"
+    },
+    {
+     "title": "Grinnell roster - Hannes Kogelnik",
+     "url": "https://pioneers.grinnell.edu/roster.aspx?rp_id=5654"
+    }
+   ],
+   "confidence": "medium"
+  },
+  "pauldelaney": {
+   "category": "Pro Basketball",
+   "headline": "Played a pro season in Perth, Australia; later a Navy JAG attorney",
+   "details": "Captain and leading scorer (19.5 ppg) as a senior, also lettered in football and baseball; inducted into the Grinnell Athletics Hall of Fame in 1998. After graduation he played a year of professional basketball in Perth, Australia, leading his team at 18 ppg, then earned a law degree from the University of Iowa (1984) and served as a U.S. Navy JAG attorney.",
+   "pro_career": "Australia - Perth, one season (late 1970s)",
+   "sources": [
+    {
+     "title": "Grinnell Athletics Hall of Fame - Paul M. Delaney",
+     "url": "https://pioneers.grinnell.edu/honors/grinnell-college-athletics-hall-of-fame/paul-m-delaney/40"
+    }
+   ],
+   "confidence": "high"
+  },
+  "johnsundell": {
+   "category": "Government/Public Service",
+   "headline": "24-year career as a commissioned officer in the U.S. Public Health Service",
+   "details": "Three-year starting center who set Grinnell records with 31 rebounds in a game and 443 in a season; inducted into the Grinnell Athletics Hall of Fame in 2002. He went on to a 24-year career as a commissioned officer in the United States Public Health Service, receiving numerous commendations.",
+   "pro_career": null,
+   "sources": [
+    {
+     "title": "Grinnell Athletics Hall of Fame - John Sundell",
+     "url": "https://pioneers.grinnell.edu/honors/grinnell-college-athletics-hall-of-fame/john-sundell/28"
+    }
+   ],
+   "confidence": "high"
+  },
+  "jimlowry": {
+   "category": "Business/Finance",
+   "headline": "Chicago business consultant (CEO, J.H. Lowry & Associates); authority on minority business development",
+   "details": "Multi-sport athlete and first Pioneer in 30 years to earn nine varsity letters; inducted into the Grinnell Athletics Hall of Fame in 1995. He became CEO of J.H. Lowry and Associates in Chicago, a recognized authority on minority business development, served as a Grinnell trustee, and received an honorary Doctor of Laws from Grinnell in 2008.",
+   "pro_career": null,
+   "sources": [
+    {
+     "title": "Grinnell Athletics Hall of Fame - James A. Lowry",
+     "url": "https://pioneers.grinnell.edu/honors/grinnell-college-athletics-hall-of-fame/james-a-lowry/58"
+    },
+    {
+     "title": "James H. Lowry '61, Doctor of Laws",
+     "url": "https://www.grinnell.edu/node/2420"
+    }
+   ],
+   "confidence": "high"
+  },
+  "jongroteluschen": {
+   "category": "Education/Academia",
+   "headline": "Math teacher and basketball coach",
+   "details": "Physical education graduate (1961) named the squad's most improved player by coach John Pfitsch as a senior. According to his class memorial, he taught math and coached junior high basketball in DeWitt, Iowa, and was later recruited by classmate Jim Lowry to coach at Grinnell.",
+   "pro_career": null,
+   "sources": [
+    {
+     "title": "Grinnell Class of 1961 In Memoriam - Groteluschen",
+     "url": "https://alumni.grinnell.edu/file/1961-memoriam/1961_obit_groteluschen.pdf"
+    }
+   ],
+   "confidence": "medium"
+  },
+  "stevewood": {
+   "category": "Pro Basketball",
+   "headline": "Played pro for the Des Moines Heat; coached at Cornell College and Richwoods HS; law degree from Illinois",
+   "details": "Grinnell Athletics Hall of Fame inductee (2018). After Grinnell he played professionally for the Des Moines Heat, coached at Cornell College and Richwoods High School (Ill.), and graduated cum laude from the University of Illinois College of Law in 2009.",
+   "pro_career": "Des Moines Heat (USA, minor-league pro)",
+   "sources": [
+    {
+     "title": "Grinnell Athletics Hall of Fame: Steve Wood",
+     "url": "https://pioneers.grinnell.edu/honors/grinnell-college-athletics-hall-of-fame/steve-wood/97"
+    }
+   ],
+   "confidence": "high"
+  },
+  "edbrands": {
+   "category": "Pro Basketball",
+   "headline": "Played pro in Germany and Ecuador; later earned a Ph.D. in geography and taught at the University of Iowa",
+   "details": "1996 NCAA D-III scoring and 3-point champion, GTE First-Team All-American and MWC MVP; Grinnell Hall of Fame (2007). He played club basketball in northern Germany and for Club Deportivo San Jose La Salle in Guayaquil, Ecuador, then earned a Ph.D. in geography and taught science, policy and development at the University of Iowa.",
+   "pro_career": "Germany (northern German club); Ecuador (Club Deportivo San Jose La Salle, Guayaquil), late 1990s",
+   "sources": [
+    {
+     "title": "Grinnell Athletics Hall of Fame: Ed Brands",
+     "url": "https://pioneers.grinnell.edu/honors/grinnell-college-athletics-hall-of-fame/ed-brands/9"
+    }
+   ],
+   "confidence": "high"
+  },
+  "davidarseneault": {
+   "category": "Coaching",
+   "headline": "Head coach of Grinnell men's basketball (since 2018); former G League head coach of the Reno Bighorns",
+   "details": "David Arseneault Jr. played and then assisted at Grinnell under his father, spent two seasons as head coach of the Reno Bighorns (Sacramento Kings' G League affiliate), and succeeded his father as Grinnell head men's basketball coach in 2018; he also heads the women's golf program and holds the best career win percentage in program history.",
+   "pro_career": null,
+   "sources": [
+    {
+     "title": "Grinnell Athletics: David Arseneault Jr. bio",
+     "url": "https://pioneers.grinnell.edu/sports/mens-basketball/roster/coaches/david-arseneault-jr-/432"
+    },
+    {
+     "title": "Wikipedia: David Arseneault Jr.",
+     "url": "https://en.wikipedia.org/wiki/David_Arseneault_Jr."
+    },
+    {
+     "title": "Arseneault Jr. to take over Pioneer men's basketball",
+     "url": "https://pioneers.grinnell.edu/news/2017/10/18/arseneault-jr-to-take-over-pioneer-mens-basketball-womens-golf-programs.aspx"
+    }
+   ],
+   "confidence": "high"
+  },
+  "johncopeland": {
+   "category": "Medicine/Health",
+   "headline": "Physician (M.D., University of Iowa); Grinnell Athletics Hall of Fame",
+   "details": "John W. 'Mouse' Copeland '59, a nine-letter athlete who captained football and basketball, earned his medical degree at the University of Iowa with an internship in Orange County, Calif. Inducted into the Grinnell Athletics Hall of Fame in 1998.",
+   "pro_career": null,
+   "sources": [
+    {
+     "title": "Grinnell Athletics Hall of Fame: John W. Copeland",
+     "url": "https://pioneers.grinnell.edu/honors/grinnell-college-athletics-hall-of-fame/john-w-copeland/38"
+    }
+   ],
+   "confidence": "high"
+  },
+  "jacktaylor": {
+   "category": "Coaching",
+   "headline": "Black River Falls (Wis.) varsity boys coach; runs Taylor Media",
+   "details": "Set the all-time NCAA single-game record with 138 points (Nov. 20, 2012) and scored 109 in another game. Had G League and European tryouts but didn't sign. Earned a biochemistry degree, founded the video production company Taylor Media, and coaches the boys' varsity team at his old high school. Grinnell's Hall of Fame credits him with 2,025 career points; the season stat pages here add up to 1,835.",
+   "pro_career": null,
+   "sources": [
+    {
+     "title": "Grinnell Athletics Hall of Fame: Jack Taylor",
+     "url": "https://pioneers.grinnell.edu/honors/grinnell-college-athletics-hall-of-fame/jack-taylor/134"
+    },
+    {
+     "title": "NCAA record holder returns to western Wisconsin alma mater to coach boys basketball (CBS Minnesota)",
+     "url": "https://www.cbsnews.com/minnesota/news/jack-taylor-ncaa-record-holder-coaches-black-river-falls-basketball"
+    },
+    {
+     "title": "From Hoops to God (Grinnell Magazine)",
+     "url": "https://www.grinnell.edu/news/hoops-god"
+    },
+    {
+     "title": "10 years after scoring 138 points (ESPN)",
+     "url": "https://africa.espn.com/mens-college-basketball/story/_/id/35039158/10-years-scoring-138-points-grinnell-jack-taylor-returns-basketball"
+    },
+    {
+     "title": "Jack Taylor '15 reflects on 138-point game (Grinnell Alumni)",
+     "url": "https://alumni.grinnell.edu/news/jack-taylor-15-138-point-game-10-year-anniversary"
+    }
+   ],
+   "confidence": "high"
+  },
+  "jefffrantz": {
+   "category": "Other",
+   "headline": "Peace Corps volunteer who played and coached basketball in Panama; later became a minister",
+   "details": "Frantz '66, a Grinnell Athletics Hall of Fame inductee (2007) in basketball and football, joined the Peace Corps after graduating and served in Panama, where he played and coached basketball from 1967 to 1969. He later became a minister.",
+   "pro_career": null,
+   "sources": [
+    {
+     "title": "Jeff Frantz - Grinnell College Athletics Hall of Fame",
+     "url": "https://pioneers.grinnell.edu/honors/grinnell-college-athletics-hall-of-fame/jeff-frantz/4"
+    }
+   ],
+   "confidence": "high"
+  },
+  "davedunlop": {
+   "category": "Business/Finance",
+   "headline": "Turned down a 1955 New York Knicks tryout invite; ran Dunlop Meat Products in Mankato, Minn.",
+   "details": "Dunlop '51, a three-time leading scorer and Grinnell Athletics Hall of Fame inductee (1995), was invited to the New York Knicks tryout camp in 1955 but declined. He ran Dunlop Meat Products in Mankato, Minnesota, retiring in 1985. Grinnell's David Dunlop '51 Trophy is named for him.",
+   "pro_career": null,
+   "sources": [
+    {
+     "title": "Dave Dunlop - Grinnell College Athletics Hall of Fame",
+     "url": "https://pioneers.grinnell.edu/honors/grinnell-college-athletics-hall-of-fame/dave-dunlop/55"
+    }
+   ],
+   "confidence": "high"
+  },
+  "jimsimmons": {
+   "category": "Other",
+   "headline": "Little All-American and Hall of Famer; earned a master's in social work and worked in the field",
+   "details": "James R. Simmons '61, a Grinnell Athletics Hall of Fame member who was all-conference in basketball and football and a Little All-American in football, earned a B.A. in sociology/anthropology and then an M.A. in Social Work from the University of Chicago (1964).",
+   "pro_career": null,
+   "sources": [
+    {
+     "title": "James R. Simmons - Grinnell College Athletics Hall of Fame",
+     "url": "https://pioneers.grinnell.edu/honors/grinnell-college-athletics-hall-of-fame/james-r-simmons/59"
+    },
+    {
+     "title": "James Simmons - Class of 1961 letters",
+     "url": "https://classletters.sites.grinnell.edu/1961/james-simmons/"
+    }
+   ],
+   "confidence": "medium"
+  },
+  "jimshaw": {
+   "category": "Coaching",
+   "headline": "NCAA Division I head coach at Texas A&M-Corpus Christi",
+   "details": "Shaw, a guard at Grinnell from 1999 to 2003 who led the team in 3-pointers on its 2001 NCAA tournament team, became a graduate assistant at UTEP (2003-05). He then held assistant jobs at Texas State, Tarleton State and Texas A&M-Corpus Christi before being promoted to head coach at Texas A&M-Corpus Christi.",
+   "pro_career": null,
+   "sources": [
+    {
+     "title": "Jim Shaw (basketball) - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Jim_Shaw_(basketball)"
+    }
+   ],
+   "confidence": "high"
+  },
+  "darrellscott": {
+   "category": "Coaching",
+   "headline": "28-season women's basketball head coach at South Suburban College; science teacher and middle school dean",
+   "details": "Scott '87, a chemistry graduate, started as a volunteer assistant at South Suburban (Community) College in 1990. He became its women's head coach in 1992 and retired in 2020 after 28 seasons. He taught science at a Chicago Catholic school from 2000 to 2017 and later became dean of students at Block Middle School in East Chicago, Ind.",
+   "pro_career": null,
+   "sources": [
+    {
+     "title": "Hoop dreams (Grinnell Alumni)",
+     "url": "https://alumni.grinnell.edu/news/darrell-scott-87"
+    },
+    {
+     "title": "Darrell Scott '87 (Grinnell Magazine)",
+     "url": "https://magazine.grinnell.edu/node/54531"
+    }
+   ],
+   "confidence": "high"
+  },
+  "claytonkaneshiro": {
+   "category": "Coaching",
+   "headline": "Assistant women's basketball coach at the University of Hawai'i at Hilo; elementary school PE teacher",
+   "details": "Kaneshiro, a Grinnell economics graduate and team captain who made second-team all-conference, joined UH Hilo's women's basketball staff as an assistant in 2017-18. He also teaches physical education at Kaumana Elementary School in Hilo and has coached the Waiakea High School girls' team.",
+   "pro_career": null,
+   "sources": [
+    {
+     "title": "Clayton Kaneshiro - UH Hilo Athletics",
+     "url": "https://hiloathletics.com/sports/womens-basketball/roster/coaches/clayton-kaneshiro/385"
+    }
+   ],
+   "confidence": "high"
+  },
+  "stevediekmann": {
+   "category": "Business/Finance",
+   "headline": "Managing director at Nomura Securities; now nonprofit director",
+   "details": "Two-time All-American who set the D-III single-season scoring record (37.3 ppg in 1994-95). Earned a University of Chicago MBA, spent 15 years in financial markets (most recently managing director at Nomura Securities), and now works as a director for the nonprofit The Leaven.",
+   "pro_career": null,
+   "sources": [
+    {
+     "title": "Grinnell Athletics Hall of Fame: Steve Diekmann",
+     "url": "https://pioneers.grinnell.edu/honors/grinnell-college-athletics-hall-of-fame/steve-diekmann/74"
+    }
+   ],
+   "confidence": "high"
+  },
+  "bobbylong": {
+   "category": "Pro Basketball",
+   "headline": "Played pro in Germany (Rattelsdorf Independents)",
+   "details": "After graduating in 2009, Long signed to play professionally in Germany with the Rattelsdorf Independents, reporting averages of 27.8 points and more than five 3-pointers per game. In a 2010 interview he said he expected to return to Germany; later career not found.",
+   "pro_career": "Germany - Rattelsdorf Independents (c. 2009-10)",
+   "sources": [
+    {
+     "title": "Scarlet & Black article on Grinnell alumni playing pro",
+     "url": "https://thesandb.com/?p=18758"
+    },
+    {
+     "title": "KP2 World blog interview (April 2010)",
+     "url": "https://kp2world.blogspot.com/2010/04"
+    }
+   ],
+   "confidence": "medium"
+  },
+  "bobmusser": {
+   "category": "Business/Finance",
+   "headline": "Corporate controller of Mobil Oil (1988); Grinnell Hall of Famer",
+   "details": "Co-captained Grinnell's 1961-62 Midwest Conference champions and was inducted into the Grinnell Athletics Hall of Fame in 1995. After Grinnell he attended M.I.T., worked in Nigeria for the Ford Foundation, then joined Mobil Oil, becoming its corporate controller in 1988.",
+   "pro_career": null,
+   "sources": [
+    {
+     "title": "Grinnell Athletics Hall of Fame: Robert Musser",
+     "url": "https://pioneers.grinnell.edu/honors/grinnell-college-athletics-hall-of-fame/robert-musser/61"
+    }
+   ],
+   "confidence": "high"
+  },
+  "aaronlevin": {
+   "category": "Coaching",
+   "headline": "College basketball coach; assistant at Illinois Wesleyan (formerly Grinnell assistant)",
+   "details": "After graduating in 2014 with an English degree, Levin coached high school basketball in the Bronx (Lehman HS) and Chicago (Taft HS), then returned to Grinnell in 2018 as an assistant men's basketball coach and assistant strength and conditioning coordinator. As of 2024-25 he was in his fourth season as an assistant coach at Illinois Wesleyan.",
+   "pro_career": null,
+   "sources": [
+    {
+     "title": "Grinnell coaches bio: Aaron Levin",
+     "url": "https://pioneers.grinnell.edu/sports/mens-basketball/roster/coaches/aaron-levin/681"
+    },
+    {
+     "title": "Illinois Wesleyan coaches bio: Aaron Levin",
+     "url": "https://www.iwusports.com/sports/mens-basketball/roster/coaches/aaron-levin/1874"
+    },
+    {
+     "title": "HoopDirt: Levin returning to Grinnell as assistant",
+     "url": "https://hoopdirt.com/?p=41861"
+    }
+   ],
+   "confidence": "high"
+  },
+  "keithchamberlain": {
+   "category": "Pro Basketball",
+   "headline": "Played pro in Germany, Latvia and Turkey; drafted into the NBA D-League",
+   "details": "The 6-9 forward (class of 2008) played professionally in Germany, Latvia (BK Jelgava, 2012-13) and Turkey (Hacettepe). He was picked in the 4th round of the 2013 D-League draft by the Austin Toros (Spurs affiliate) and later played 5 games for the Reno Bighorns in 2014 under fellow Grinnellian Dave Arseneault Jr.",
+   "pro_career": "Germany; Latvia - BK Jelgava (2012-13); Turkey - Hacettepe; NBA D-League - Austin Toros draftee (2013), Reno Bighorns (2014)",
+   "sources": [
+    {
+     "title": "D3hoops: Grinnell alum gets drafted into D-League",
+     "url": "https://www.d3hoops.net/seasons/men/2013-14/contrib/20131108m3mgg2"
+    },
+    {
+     "title": "RealGM: Keith Chamberlain",
+     "url": "https://basketball.realgm.com/player/Keith-Chamberlain/Summary/43756"
+    },
+    {
+     "title": "The System Goes Pro (Grinnell College)",
+     "url": "https://grinnell.edu/news/system-goes-pro"
+    },
+    {
+     "title": "Scout Basketball: Keith Chamberlain",
+     "url": "https://scoutbasketball.com/player/keith-chamberlain"
+    }
+   ],
+   "confidence": "high"
+  },
+  "georgemcjimsey": {
+   "category": "Education/Academia",
+   "headline": "History professor at Iowa State for 37 years; department chair",
+   "details": "Graduated from Grinnell in 1958 with honors in history, then went on to graduate school. He spent 37 years as an American history professor at Iowa State University, chairing the department for 10 years, and received an honorary Doctor of Humane Letters from Grinnell in 1998.",
+   "pro_career": null,
+   "sources": [
+    {
+     "title": "Obituary: George McJimsey (Grandon Funeral & Cremation Care)",
+     "url": "https://www.grandonfuneralandcremationcare.com/obituary/668414/George-McJimsey/"
+    },
+    {
+     "title": "Annals of Iowa: 'Naturalized Iowan'",
+     "url": "https://pubs.lib.uiowa.edu/annals-of-iowa/article/id/14045"
+    }
+   ],
+   "confidence": "medium"
+  },
+  "dennisasby": {
+   "category": "Medicine/Health",
+   "headline": "Physician (internal medicine) in Portland, Ore.",
+   "details": "Three-sport Hall of Famer (football, basketball, track) on the early-'60s title teams. Graduated from the University of Iowa medical school and became an internist.",
+   "pro_career": null,
+   "sources": [
+    {
+     "title": "Grinnell Athletics Hall of Fame: Dennis Asby",
+     "url": "https://pioneers.grinnell.edu/honors/grinnell-college-athletics-hall-of-fame/dennis-asby/62"
+    }
+   ],
+   "confidence": "high"
+  },
+  "richardwemer": {
+   "category": "Medicine/Health",
+   "headline": "Surgeon (otolaryngology \u2013 head & neck surgery)",
+   "details": "Eleven-letter athlete and football All-American who played one season of basketball. Went to medical school and did his residency in otolaryngology\u2013head and neck surgery at the University of Kansas Medical Center.",
+   "pro_career": null,
+   "sources": [
+    {
+     "title": "Grinnell Athletics Hall of Fame: Richard Wemer",
+     "url": "https://pioneers.grinnell.edu/honors/grinnell-college-athletics-hall-of-fame/richard-wemer/10"
+    }
+   ],
+   "confidence": "high"
+  },
+  "bobdibble": {
+   "category": "Medicine/Health",
+   "headline": "Physician; taught at Howard University medicine",
+   "details": "Three-time conference tennis champion who lettered three years in basketball. Earned his M.D. at Howard University, taught there and ran a private practice for nearly four decades.",
+   "pro_career": null,
+   "sources": [
+    {
+     "title": "Grinnell Athletics Hall of Fame: Robert Dibble",
+     "url": "https://pioneers.grinnell.edu/honors/grinnell-college-athletics-hall-of-fame/robert-dibble/17"
+    }
+   ],
+   "confidence": "high"
+  },
+  "bobwatt": {
+   "category": "Law",
+   "headline": "Founded D.C. law firm Watt, Tieder, Hoffar & Fitzgerald",
+   "details": "Nine-letter athlete and 1966-67 basketball captain. Founded the construction-law firm Watt, Tieder, Hoffar and Fitzgerald in 1978 and was named one of Virginia's best lawyers.",
+   "pro_career": null,
+   "sources": [
+    {
+     "title": "Grinnell Athletics Hall of Fame: Robert Watt",
+     "url": "https://pioneers.grinnell.edu/honors/grinnell-college-athletics-hall-of-fame/robert-watt/29"
+    }
+   ],
+   "confidence": "high"
+  },
+  "jeffpedersen": {
+   "category": "Coaching",
+   "headline": "Grinnell head football coach, then head track & field coach",
+   "details": "Two-time football All-American who also lettered twice in basketball. After coaching at Catholic University he returned to Grinnell as head football coach for ten years (MWC Coach of the Year in his first season) and became head track and field coach in 2020.",
+   "pro_career": null,
+   "sources": [
+    {
+     "title": "Grinnell Athletics Hall of Fame: Jeff Pedersen",
+     "url": "https://pioneers.grinnell.edu/honors/grinnell-college-athletics-hall-of-fame/jeff-pedersen/122"
+    }
+   ],
+   "confidence": "high"
+  }
+ }
+}

@@ -1,0 +1,380 @@
+{
+ "1947-48": {
+  "record": "9-9",
+  "conf_record": "5-8"
+ },
+ "1948-49": {
+  "coach": "John Pfitsch",
+  "record": "12-5",
+  "conf_record": "9-4"
+ },
+ "1949-50": {
+  "coach": "John Pfitsch",
+  "record": "11-7",
+  "conf_record": "9-4"
+ },
+ "1950-51": {
+  "coach": "John Pfitsch",
+  "record": "8-10",
+  "conf_record": "6-7"
+ },
+ "1951-52": {
+  "coach": "John Pfitsch",
+  "record": "5-13",
+  "conf_record": "3-10"
+ },
+ "1952-53": {
+  "coach": "John Pfitsch",
+  "record": "10-8",
+  "conf_record": "7-5"
+ },
+ "1953-54": {
+  "coach": "John Pfitsch",
+  "record": "10-8",
+  "conf_record": "8-4"
+ },
+ "1954-55": {
+  "coach": "John Pfitsch",
+  "record": "13-8",
+  "conf_record": "6-6"
+ },
+ "1955-56": {
+  "coach": "John Pfitsch",
+  "record": "11-9",
+  "conf_record": "9-7"
+ },
+ "1956-57": {
+  "coach": "John Pfitsch",
+  "record": "9-11",
+  "conf_record": "8-8"
+ },
+ "1957-58": {
+  "coach": "John Pfitsch",
+  "record": "8-13",
+  "conf_record": "6-10"
+ },
+ "1958-59": {
+  "coach": "John Pfitsch",
+  "record": "13-8",
+  "conf_record": "12-4"
+ },
+ "1959-60": {
+  "coach": "John Pfitsch",
+  "record": "9-13",
+  "conf_record": "8-10"
+ },
+ "1960-61": {
+  "coach": "John Pfitsch",
+  "record": "11-10",
+  "conf_record": "9-9"
+ },
+ "1961-62": {
+  "coach": "John Pfitsch",
+  "record": "18-4",
+  "conf_record": "16-2"
+ },
+ "1962-63": {
+  "coach": "John Pfitsch",
+  "record": "12-8",
+  "conf_record": "11-7"
+ },
+ "1963-64": {
+  "coach": "John Pfitsch",
+  "record": "12-10",
+  "conf_record": "9-9"
+ },
+ "1964-65": {
+  "coach": "John Pfitsch",
+  "record": "7-15",
+  "conf_record": "5-13"
+ },
+ "1965-66": {
+  "coach": "John Pfitsch",
+  "record": "3-19",
+  "conf_record": "1-17"
+ },
+ "1966-67": {
+  "coach": "John Pfitsch",
+  "record": "2-20",
+  "conf_record": "2-16"
+ },
+ "1967-68": {
+  "coach": "John Pfitsch",
+  "record": "2-20",
+  "conf_record": "2-16"
+ },
+ "1968-69": {
+  "coach": "John Pfitsch and Edd Bowers",
+  "record": "5-17",
+  "conf_record": "3-15"
+ },
+ "1969-70": {
+  "coach": "John Pfitsch",
+  "record": "8-14",
+  "conf_record": "7-11"
+ },
+ "1970-71": {
+  "coach": "John Pfitsch",
+  "record": "2-20",
+  "conf_record": "2-16"
+ },
+ "1971-72": {
+  "coach": "Ray Boyd",
+  "record": "5-16",
+  "conf_record": "4-14"
+ },
+ "1972-73": {
+  "coach": "Ray Boyd",
+  "record": "2-19",
+  "conf_record": "2-12"
+ },
+ "1973-74": {
+  "coach": "Edd Bowers",
+  "record": "4-16",
+  "conf_record": "1-13"
+ },
+ "1974-75": {
+  "coach": "Ron Mitchell",
+  "record": "8-14",
+  "conf_record": "6-10"
+ },
+ "1975-76": {
+  "coach": "Ron Mitchell",
+  "record": "6-14",
+  "conf_record": "6-10"
+ },
+ "1976-77": {
+  "coach": "Art Peterson",
+  "record": "1-20",
+  "conf_record": "0-10"
+ },
+ "1977-78": {
+  "coach": "Art Peterson",
+  "record": "3-19",
+  "conf_record": "2-8"
+ },
+ "1978-79": {
+  "coach": "Art Peterson",
+  "record": "4-18",
+  "conf_record": "2-8"
+ },
+ "1979-80": {
+  "coach": "Art Peterson",
+  "record": "0-22",
+  "conf_record": "0-14"
+ },
+ "1980-81": {
+  "coach": "John Harvey",
+  "record": "3-19",
+  "conf_record": "2-12"
+ },
+ "1982-83": {
+  "coach": "John Harvey",
+  "record": "7-15",
+  "conf_record": "5-9"
+ },
+ "1983-84": {
+  "coach": "Gar Smith",
+  "record": "6-16",
+  "conf_record": "3-11"
+ },
+ "1984-85": {
+  "coach": "Gar Smith",
+  "record": "9-13",
+  "conf_record": "7-7"
+ },
+ "1985-86": {
+  "coach": "Gar Smith",
+  "record": "7-15",
+  "conf_record": "4-10"
+ },
+ "1986-87": {
+  "coach": "Gar Smith",
+  "record": "5-17",
+  "conf_record": "3-11"
+ },
+ "1987-88": {
+  "coach": "Jeff Westlund",
+  "record": "1-21",
+  "conf_record": "0-14"
+ },
+ "1988-89": {
+  "coach": "Jeff Westlund",
+  "record": "4-18",
+  "conf_record": "1-13"
+ },
+ "1989-90": {
+  "coach": "David Arseneault",
+  "record": "3-19",
+  "conf_record": "2-12"
+ },
+ "1990-91": {
+  "coach": "David Arseneault",
+  "record": "7-15",
+  "conf_record": "3-11"
+ },
+ "1991-92": {
+  "coach": "David Arseneault",
+  "record": "11-11",
+  "conf_record": "5-8"
+ },
+ "1992-93": {
+  "coach": "David Arseneault",
+  "record": "10-12",
+  "conf_record": "5-9"
+ },
+ "1993-94": {
+  "coach": "David Arseneault",
+  "record": "13-8",
+  "conf_record": "8-6"
+ },
+ "1994-95": {
+  "coach": "David Arseneault",
+  "record": "14-7",
+  "conf_record": "9-5"
+ },
+ "1995-96": {
+  "coach": "David Arseneault",
+  "record": "17-8",
+  "conf_record": "11-3"
+ },
+ "1996-97": {
+  "coach": "David Arseneault",
+  "record": "11-12",
+  "conf_record": "8-6"
+ },
+ "1997-98": {
+  "coach": "David Arseneault",
+  "record": "10-12",
+  "conf_record": "5-8"
+ },
+ "1998-99": {
+  "coach": "David Arseneault",
+  "record": "10-12",
+  "conf_record": "7-9"
+ },
+ "1999-00": {
+  "coach": "David Arseneault",
+  "record": "6-16",
+  "conf_record": "3-13"
+ },
+ "2000-01": {
+  "coach": "David Arseneault",
+  "record": "16-8",
+  "conf_record": "12-4"
+ },
+ "2001-02": {
+  "coach": "David Arseneault",
+  "record": "12-12",
+  "conf_record": "9-7"
+ },
+ "2002-03": {
+  "coach": "David Arseneault",
+  "record": "19-6",
+  "conf_record": "13-3"
+ },
+ "2003-04": {
+  "record": "18-6",
+  "conf_record": "11-5",
+  "coach": "David Arseneault"
+ },
+ "2004-05": {
+  "record": "8-15",
+  "conf_record": "5-11",
+  "coach": "David Arseneault"
+ },
+ "2005-06": {
+  "record": "14-9",
+  "conf_record": "10-6",
+  "coach": "David Arseneault"
+ },
+ "2006-07": {
+  "record": "17-7",
+  "conf_record": "13-3",
+  "coach": "David Arseneault"
+ },
+ "2007-08": {
+  "record": "16-8",
+  "conf_record": "11-5",
+  "coach": "David Arseneault"
+ },
+ "2008-09": {
+  "record": "18-7",
+  "conf_record": "13-3",
+  "coach": "David Arseneault"
+ },
+ "2009-10": {
+  "record": "8-15",
+  "conf_record": "6-10",
+  "coach": "David Arseneault"
+ },
+ "2010-11": {
+  "record": "18-7",
+  "conf_record": "12-6",
+  "coach": "David Arseneault"
+ },
+ "2011-12": {
+  "record": "18-4",
+  "coach": "David Arseneault"
+ },
+ "2012-13": {
+  "record": "16-5",
+  "coach": "David Arseneault"
+ },
+ "2013-14": {
+  "record": "19-5",
+  "coach": "David Arseneault"
+ },
+ "2014-15": {
+  "record": "15-9",
+  "coach": "David Arseneault"
+ },
+ "2015-16": {
+  "record": "9-14",
+  "coach": "David Arseneault"
+ },
+ "2016-17": {
+  "record": "15-7",
+  "coach": "David Arseneault"
+ },
+ "2017-18": {
+  "record": "13-10",
+  "coach": "David Arseneault"
+ },
+ "2018-19": {
+  "record": "19-6",
+  "coach": "David Arseneault Jr."
+ },
+ "2019-20": {
+  "record": "12-11",
+  "coach": "David Arseneault Jr."
+ },
+ "2021-22": {
+  "record": "16-9",
+  "coach": "David Arseneault Jr."
+ },
+ "2022-23": {
+  "record": "8-15",
+  "coach": "David Arseneault Jr."
+ },
+ "2023-24": {
+  "record": "19-7",
+  "coach": "David Arseneault Jr."
+ },
+ "2024-25": {
+  "record": "18-7",
+  "coach": "David Arseneault Jr."
+ },
+ "2025-26": {
+  "record": "22-4",
+  "coach": "David Arseneault Jr.",
+  "conf_record": "15-1",
+  "note": "MWC regular-season & tournament champions; NCAA Tournament"
+ },
+ "2026-27": {
+  "record": "5-1",
+  "coach": "David Arseneault Jr.",
+  "conf_record": "2-0",
+  "note": "In progress"
+ }
+}

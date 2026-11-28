@@ -1,0 +1,396 @@
+[
+ {
+  "id": "vinnycurta",
+  "name": "Vinny Curta",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No verified post-college information found",
+  "details": "Grinnell's 2,000-point scorer (class of 2019) who set NCAA D-III free-throw records. A EuroBasket profile under his name exists but its visible data (Argentina youth national teams) does not appear to match him, so no pro career is confirmed.",
+  "pro_career": null,
+  "sources": [
+   {
+    "title": "Curta joins 2,000-point club (Grinnell Athletics)",
+    "url": "https://pioneers.grinnell.edu/news/2019/1/5/mens-basketball-curta-joins-exclusive-2-000-point-club-in-pioneers-loss-at-ripon.aspx"
+   }
+  ],
+  "confidence": "low"
+ },
+ {
+  "id": "jacktaylor",
+  "name": "Jack Taylor",
+  "status": "found",
+  "category": "Coaching",
+  "headline": "NCAA single-game record holder (138 pts); had G League/overseas tryouts, then ministry and video production; now coaches Black River Falls HS boys basketball",
+  "details": "After Grinnell, Taylor signed with an agent and had an NBA G League tryout and a European tryout, but never signed a pro contract. In 2016 he became a ministry resident at Prairie Lakes Church in Waterloo, Iowa, and later ran a video production/podcast business in Black River Falls, Wis. As of late 2024 he was coaching the Black River Falls High School boys basketball team, his alma mater.",
+  "pro_career": null,
+  "sources": [
+   {
+    "title": "NCAA record holder returns to western Wisconsin alma mater to coach boys basketball (CBS Minnesota)",
+    "url": "https://www.cbsnews.com/minnesota/news/jack-taylor-ncaa-record-holder-coaches-black-river-falls-basketball"
+   },
+   {
+    "title": "From Hoops to God (Grinnell Magazine)",
+    "url": "https://www.grinnell.edu/news/hoops-god"
+   },
+   {
+    "title": "10 years after scoring 138 points (ESPN)",
+    "url": "https://africa.espn.com/mens-college-basketball/story/_/id/35039158/10-years-scoring-138-points-grinnell-jack-taylor-returns-basketball"
+   },
+   {
+    "title": "Jack Taylor '15 reflects on 138-point game (Grinnell Alumni)",
+    "url": "https://alumni.grinnell.edu/news/jack-taylor-15-138-point-game-10-year-anniversary"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "dennisblyly",
+  "name": "Dennis Blyly",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No verified post-college information found",
+  "details": "Searches turned up no source tying this player to a post-Grinnell career.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "stevenordlund",
+  "name": "Steve Nordlund",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No verified post-college information found",
+  "details": "Searches turned up no source tying this player to a post-Grinnell career.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "jefffrantz",
+  "name": "Jeff Frantz",
+  "status": "found",
+  "category": "Other",
+  "headline": "Peace Corps volunteer who played and coached basketball in Panama; later became a minister",
+  "details": "Frantz '66, a Grinnell Athletics Hall of Fame inductee (2007) in basketball and football, joined the Peace Corps after graduating and served in Panama, where he played and coached basketball from 1967 to 1969. He later became a minister.",
+  "pro_career": null,
+  "sources": [
+   {
+    "title": "Jeff Frantz - Grinnell College Athletics Hall of Fame",
+    "url": "https://pioneers.grinnell.edu/honors/grinnell-college-athletics-hall-of-fame/jeff-frantz/4"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "patwalsh",
+  "name": "Pat Walsh",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No verified post-college information found",
+  "details": "Searches turned up no source tying this player to a post-Grinnell career.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "davedunlop",
+  "name": "Dave Dunlop",
+  "status": "found",
+  "category": "Business/Finance",
+  "headline": "Turned down a 1955 New York Knicks tryout invite; ran Dunlop Meat Products in Mankato, Minn.",
+  "details": "Dunlop '51, a three-time leading scorer and Grinnell Athletics Hall of Fame inductee (1995), was invited to the New York Knicks tryout camp in 1955 but declined. He ran Dunlop Meat Products in Mankato, Minnesota, retiring in 1985. Grinnell's David Dunlop '51 Trophy is named for him.",
+  "pro_career": null,
+  "sources": [
+   {
+    "title": "Dave Dunlop - Grinnell College Athletics Hall of Fame",
+    "url": "https://pioneers.grinnell.edu/honors/grinnell-college-athletics-hall-of-fame/dave-dunlop/55"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "dickcrowl",
+  "name": "Dick Crowl",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No verified post-college information found",
+  "details": "Searches turned up no source tying this player to a post-Grinnell career.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "jacksonqualley",
+  "name": "Jackson Qualley",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No verified post-college information found",
+  "details": "Played at Grinnell in 2018-19 and 2019-20 (19.0 ppg); no later playing or career information found.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "kenheiser",
+  "name": "Ken Heiser",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No verified post-college information found",
+  "details": "Searches turned up no source tying this player to a post-Grinnell career.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "mikeschwartz",
+  "name": "Mike Schwartz",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No verified post-college information found",
+  "details": "A Mike Schwartz appears on Grinnell's 1967 football roster, but no post-college career information was found. Not the same person as the Israeli pro player Mike Schwartz (born 1949, Maccabi Tel Aviv).",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "colerobertson",
+  "name": "Cole Robertson",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No verified post-college information found",
+  "details": "Searches turned up no source tying this player to a post-Grinnell career.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "woodypiirto",
+  "name": "Woody Piirto",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No verified post-college information found",
+  "details": "A College Basketball Reference page exists under this name (possibly a pre-Grinnell D-I stint), but no post-college career information was found.",
+  "pro_career": null,
+  "sources": [
+   {
+    "title": "Woody Piirto - College Basketball Reference",
+    "url": "https://aws.sports-reference.com/cbb/players/woody-piirto-1.html"
+   }
+  ],
+  "confidence": "low"
+ },
+ {
+  "id": "seanmurphy",
+  "name": "Sean Murphy",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No verified post-college information found",
+  "details": "Graduated in 2026 after four seasons; a top 3-point shooter, three-time CSC Academic All-District pick, and NABC Honors Court member. No post-graduation plans found yet.",
+  "pro_career": null,
+  "sources": [
+   {
+    "title": "Sean Murphy - Grinnell roster",
+    "url": "https://pioneers.grinnell.edu/sports/mens-basketball/roster/sean-murphy/15288"
+   }
+  ],
+  "confidence": "low"
+ },
+ {
+  "id": "jimsimmons",
+  "name": "Jim Simmons",
+  "status": "found",
+  "category": "Other",
+  "headline": "Little All-American and Hall of Famer; earned a master's in social work and worked in the field",
+  "details": "James R. Simmons '61, a Grinnell Athletics Hall of Fame member who was all-conference in basketball and football and a Little All-American in football, earned a B.A. in sociology/anthropology and then an M.A. in Social Work from the University of Chicago (1964).",
+  "pro_career": null,
+  "sources": [
+   {
+    "title": "James R. Simmons - Grinnell College Athletics Hall of Fame",
+    "url": "https://pioneers.grinnell.edu/honors/grinnell-college-athletics-hall-of-fame/james-r-simmons/59"
+   },
+   {
+    "title": "James Simmons - Class of 1961 letters",
+    "url": "https://classletters.sites.grinnell.edu/1961/james-simmons/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "frankorth",
+  "name": "Frank Orth",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No verified post-college information found",
+  "details": "Searches turned up no source tying this player to a post-Grinnell career.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "jimshaw",
+  "name": "Jim Shaw",
+  "status": "found",
+  "category": "Coaching",
+  "headline": "NCAA Division I head coach at Texas A&M-Corpus Christi",
+  "details": "Shaw, a guard at Grinnell from 1999 to 2003 who led the team in 3-pointers on its 2001 NCAA tournament team, became a graduate assistant at UTEP (2003-05). He then held assistant jobs at Texas State, Tarleton State and Texas A&M-Corpus Christi before being promoted to head coach at Texas A&M-Corpus Christi.",
+  "pro_career": null,
+  "sources": [
+   {
+    "title": "Jim Shaw (basketball) - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Jim_Shaw_(basketball)"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "darrellscott",
+  "name": "Darrell Scott",
+  "status": "found",
+  "category": "Coaching",
+  "headline": "28-season women's basketball head coach at South Suburban College; science teacher and middle school dean",
+  "details": "Scott '87, a chemistry graduate, started as a volunteer assistant at South Suburban (Community) College in 1990. He became its women's head coach in 1992 and retired in 2020 after 28 seasons. He taught science at a Chicago Catholic school from 2000 to 2017 and later became dean of students at Block Middle School in East Chicago, Ind.",
+  "pro_career": null,
+  "sources": [
+   {
+    "title": "Hoop dreams (Grinnell Alumni)",
+    "url": "https://alumni.grinnell.edu/news/darrell-scott-87"
+   },
+   {
+    "title": "Darrell Scott '87 (Grinnell Magazine)",
+    "url": "https://magazine.grinnell.edu/node/54531"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "dickvonmaur",
+  "name": "Dick Von Maur",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No verified post-college information found",
+  "details": "Possibly Richard B. von Maur Jr. (1932-2018), longtime co-chairman of the Von Maur department store chain in Davenport, Iowa, whose age fits the Grinnell class of ~1955. No source found confirms that he attended Grinnell, so this is not recorded as a match.",
+  "pro_career": null,
+  "sources": [
+   {
+    "title": "Remembering Richard von Maur (WVIK)",
+    "url": "https://www.wvik.org/economy/2018-10-16/remembering-richard-von-maur"
+   }
+  ],
+  "confidence": "low"
+ },
+ {
+  "id": "toddyoung",
+  "name": "Todd Young",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No verified post-college information found",
+  "details": "Searches turned up no source tying this player to a post-Grinnell career.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "claytonkaneshiro",
+  "name": "Clayton Kaneshiro",
+  "status": "found",
+  "category": "Coaching",
+  "headline": "Assistant women's basketball coach at the University of Hawai'i at Hilo; elementary school PE teacher",
+  "details": "Kaneshiro, a Grinnell economics graduate and team captain who made second-team all-conference, joined UH Hilo's women's basketball staff as an assistant in 2017-18. He also teaches physical education at Kaumana Elementary School in Hilo and has coached the Waiakea High School girls' team.",
+  "pro_career": null,
+  "sources": [
+   {
+    "title": "Clayton Kaneshiro - UH Hilo Athletics",
+    "url": "https://hiloathletics.com/sports/womens-basketball/roster/coaches/clayton-kaneshiro/385"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "seancullinane",
+  "name": "Sean Cullinane",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No verified post-college information found",
+  "details": "Searches turned up no source tying this player to a post-Grinnell career.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "chuckpatterson",
+  "name": "Chuck Patterson",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No verified post-college information found",
+  "details": "Searches turned up no source tying this player to a post-Grinnell career.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "johnscholz",
+  "name": "John Scholz",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No verified post-college information found",
+  "details": "Searches turned up no source tying this player to a post-Grinnell career.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "andrisupitis",
+  "name": "Andris Upitis",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No verified post-college information found",
+  "details": "Searches turned up no source tying this player to a post-Grinnell career.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "patrickchoquette",
+  "name": "Patrick Choquette",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No verified post-college information found",
+  "details": "Searches turned up no source tying this player to a post-Grinnell career.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "scottlewis",
+  "name": "Scott Lewis",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No verified post-college information found",
+  "details": "Searches turned up no source tying this player to a post-Grinnell career.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "dougsauerwein",
+  "name": "Doug Sauerwein",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No verified post-college information found",
+  "details": "Searches turned up no source tying this player to a post-Grinnell career.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "gordonkinkead",
+  "name": "Gordon Kinkead",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "No verified post-college information found",
+  "details": "Searches turned up no source tying this player to a post-Grinnell career.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ }
+]
