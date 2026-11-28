@@ -1,3 +1,6 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Pioneer Hoops Archive</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -180,6 +183,46 @@ svg .lbl-strong { fill: var(--ink); font-weight: 600; }
 .outcome p { margin: 8px 0 0; }
 .outcome .src { margin-top: 10px; font-size: 13px; display: grid; gap: 2px; }
 .empty { color: var(--muted); font-style: italic; }
+/* phone list view for players (table hidden on small screens) */
+.plist { display: none; gap: 8px; }
+.pcard { display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: 4px 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px; cursor: pointer; text-align: left; width: 100%; }
+.pcard .avatar { width: 48px; height: 48px; grid-row: span 2; }
+.pcard .top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; min-width: 0; }
+.pcard .nm { font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pcard .meta { color: var(--muted); font-size: 12px; }
+.pcard .strip { grid-column: 2; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; margin-top: 2px; }
+.pcard .strip div { display: grid; }
+.pcard .strip b { font: 500 15px/1.2 var(--font-mono); }
+.pcard .strip span { font: 600 10px/1 var(--font-display); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.pcard .strip .hot b { color: var(--scarlet-ink); font-weight: 700; }
+.sort-sm { display: none; }
+@media (max-width: 640px) {
+  .mast .wrap { padding-block: 18px 16px; gap: 10px; }
+  .mast p { display: none; }
+  h1 { font-size: 40px; }
+  .facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .fact:nth-child(3), .fact:nth-child(4) { display: none; }
+  .fact b { font-size: 24px; }
+  .fact span { font-size: 11px; line-height: 1.25; display: block; }
+  .tab { padding: 12px 10px 10px; font-size: 16px; }
+  main .wrap { padding-block: 18px 48px; }
+  section[data-view] { gap: 18px; }
+  h2 { font-size: 24px; }
+  .hide-sm, [data-view="players"] .sub { display: none; }
+  .controls { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .controls .field { min-width: 0; }
+  .field input, .field select, .field input[type="search"], .field input[type="number"] { width: 100%; }
+  .field-q { grid-column: 1 / -1; }
+  .seg { width: 100%; } .seg button { flex: 1; }
+  .sort-sm { display: grid; }
+  .count { grid-column: 1 / -1; }
+  [data-view="players"] .tbl-wrap { display: none; }
+  .plist { display: grid; }
+  .panel { padding: 14px; }
+  .big { font-size: 48px; }
+  .now .head .seg, .panel .head .seg { width: 100%; }
+  th, td { padding: 7px 8px; }
+}
 @media (max-width: 560px) {
   .dr-head { grid-template-columns: 1fr; }
   .dr-head .avatar { width: 96px; height: 120px; }
@@ -204,9 +247,9 @@ svg .lbl-strong { fill: var(--ink); font-weight: 600; }
 <nav class="tabs" aria-label="Sections">
   <div class="wrap" role="tablist">
     <button class="tab" role="tab" id="tab-players" data-tab="players">Players</button>
-    <button class="tab" role="tab" id="tab-seasons" data-tab="seasons">Seasons &amp; Now</button>
+    <button class="tab" role="tab" id="tab-seasons" data-tab="seasons">Seasons</button>
     <button class="tab" role="tab" id="tab-lab" data-tab="lab">Stat Lab</button>
-    <button class="tab" role="tab" id="tab-after" data-tab="after">Life After Grinnell</button>
+    <button class="tab" role="tab" id="tab-after" data-tab="after">Life After</button>
   </div>
 </nav>
 
@@ -221,15 +264,17 @@ svg .lbl-strong { fill: var(--ink); font-weight: 600; }
         </div>
       </div>
       <div class="controls">
-        <div class="field"><label for="q">Search</label><input id="q" type="search" placeholder="Name or hometown"></div>
+        <div class="field field-q"><label for="q">Search</label><input id="q" type="search" placeholder="Name or hometown"></div>
         <div class="field"><label for="era">Played in</label><select id="era"></select></div>
         <div class="field"><label for="oc">After Grinnell</label><select id="oc"></select></div>
         <div class="field"><label for="st">Status</label><select id="st"><option value="">All</option><option value="former">Former players</option><option value="current">Current roster</option></select></div>
         <div class="field"><label for="mingp">Min games</label><input id="mingp" type="number" min="0" value="0"></div>
         <div class="field"><span class="lbl">Show</span><div class="seg" id="mode"><button data-mode="avg" aria-pressed="true">Per game</button><button data-mode="tot" aria-pressed="false">Totals</button></div></div>
+        <div class="field sort-sm"><label for="sortsm">Sort by</label><select id="sortsm"></select></div>
         <span class="count" id="count"></span>
       </div>
       <div class="tbl-wrap"><table id="ptable"><thead></thead><tbody></tbody></table></div>
+      <div class="plist" id="plist"></div>
     </section>
 
     <!-- SEASONS & NOW -->
@@ -378,6 +423,11 @@ function init() {
   initLab();
   initAfter();
   addEventListener("hashchange", route);
+  let rz, lastW = innerWidth;
+  addEventListener("resize", () => {
+    clearTimeout(rz);
+    rz = setTimeout(() => { if (innerWidth === lastW) return; lastW = innerWidth; setView(currentView); }, 150);
+  });
   route();
 }
 
@@ -440,6 +490,10 @@ function initPlayers() {
     renderPlayers();
   });
   $("#ptable tbody").addEventListener("click", e => { const tr = e.target.closest("tr"); if (tr) location.hash = "p-" + tr.dataset.id; });
+  $("#plist").addEventListener("click", e => { const c = e.target.closest(".pcard"); if (c) location.hash = "p-" + c.dataset.id; });
+  $("#sortsm").addEventListener("input", e => {
+    const [k, d] = e.target.value.split(":"); pstate.sort = k; pstate.dir = +d; renderPlayers();
+  });
   renderPlayers();
 }
 function filtered() {
@@ -479,6 +533,21 @@ function renderPlayers() {
       ${cols.map(c => `<td class="n">${fmt(c, cval(p, c))}</td>`).join("")}
       <td class="l">${chip}</td></tr>`;
   }).join("");
+  // phone: sort control + card list
+  const sortOpts = [["name:1", "Name (A–Z)"], ["first_season:-1", "Most recent"], ["first_season:1", "Oldest first"], ...cols.map(c => [`${c}:-1`, STATS[c].n])];
+  $("#sortsm").innerHTML = sortOpts.map(([v, t]) => `<option value="${v}">${esc(t)}</option>`).join("");
+  $("#sortsm").value = `${k}:${d}`;
+  if ($("#sortsm").value !== `${k}:${d}`) $("#sortsm").value = `${k}:-1`;
+  const base = pstate.mode === "avg" ? ["gp", "ppg", "rpg", "apg"] : ["gp", "pts", "reb", "ast"];
+  const strip = STATS[k] && !base.includes(k) ? [base[0], base[1], base[2], k] : base;
+  $("#plist").innerHTML = rows.slice(0, 200).map(p => {
+    const o = p.outcome;
+    const chip = o && o.category !== "Current Player" ? `<span class="chip ${o.pro_career ? "pro" : ""}">${esc(o.pro_career ? "Pro" : o.category)}</span>` : (p.active ? '<span class="tag-now">Now</span>' : "");
+    return `<button class="pcard" data-id="${p.id}">${avatar(p)}
+      <div class="top"><span class="nm">${esc(p.name)}</span>${chip}</div>
+      <div class="meta">${yrs(p)}${p.pos ? " · " + esc(p.pos) : ""}</div>
+      <div class="strip">${strip.map(c => `<div class="${c === k ? "hot" : ""}"><b>${fmt(c, cval(p, c))}</b><span>${STATS[c].s}</span></div>`).join("")}</div></button>`;
+  }).join("") + (rows.length > 200 ? `<p class="note">Showing the first 200. Search or filter to narrow the list.</p>` : "");
 }
 
 /* ---------- DRAWER ---------- */
@@ -551,7 +620,7 @@ addEventListener("keydown", e => { if (e.key === "Escape") closeDrawer(); });
 function drawPlayerBars(p) {
   const svg = $("#dr-bars"); if (!svg) return;
   const ss = Object.keys(p.seasons).sort().filter(s => p.seasons[s].stats);
-  const W = 640, H = 200, m = {t: 22, r: 8, b: 28, l: 34};
+  const W = Math.max(280, svg.parentElement.clientWidth || 640), H = 200, m = {t: 22, r: 8, b: 28, l: 34};
   svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.style.width = "100%"; svg.style.height = "auto";
   const max = Math.max(10, ...ss.map(s => p.seasons[s].stats.ppg || 0));
   const tk = ticks(0, max, 4), top = tk[tk.length - 1] < max ? max : tk[tk.length - 1];
@@ -675,17 +744,17 @@ function renderNow() {
 
 let sSort = {k: "season", d: -1};
 function renderSeasonTable() {
-  const cols = [["season", "Season", "l"], ["coach", "Coach", "l"], ["w", "Record", ""], ["winpct", "Win %", ""], ["conf", "MWC", ""], ["ppg", "Team PPG", ""], ["tpa", "3PA / G", ""], ["top", "Leading scorer", "l"], ["note", "", "l"]];
+  const cols = [["season", "Season", "l"], ["coach", "Coach", "l hide-sm"], ["w", "Record", ""], ["winpct", "Win %", ""], ["conf", "MWC", "hide-sm"], ["ppg", "Team PPG", ""], ["tpa", "3PA / G", "hide-sm"], ["top", "Leading scorer", "l"], ["note", "", "l hide-sm"]];
   $("#stable thead").innerHTML = "<tr>" + cols.map(([k, t, c]) => `<th class="${c}" data-k="${k}" ${sSort.k === k ? `aria-sort="${sSort.d < 0 ? "descending" : "ascending"}"` : ""}>${t}</th>`).join("") + "</tr>";
   const rows = [...TEAM];
   const g = t => sSort.k === "top" ? t.top?.ppg : t[sSort.k];
   rows.sort((a, b) => { const va = g(a), vb = g(b); if (va == null || va === "") return 1; if (vb == null || vb === "") return -1; return (va > vb ? 1 : va < vb ? -1 : 0) * sSort.d; });
   $("#stable tbody").innerHTML = rows.map(t => `<tr data-id="${t.top?.id || ""}">
-    <td class="l"><b>${t.season}</b></td><td class="l dim">${esc(t.coach)}</td>
+    <td class="l"><b>${t.season}</b></td><td class="l dim hide-sm">${esc(t.coach)}</td>
     <td class="n">${t.w != null && !isNaN(t.w) ? `${t.w}-${t.l}` : "–"}</td><td class="n">${t.winpct != null ? t.winpct.toFixed(3).replace(/^0/, "") : "–"}</td>
-    <td class="n">${esc(t.conf || "–")}</td><td class="n">${t.ppg ? t.ppg.toFixed(1) : "–"}</td><td class="n">${t.tpa ? t.tpa.toFixed(1) : "–"}</td>
+    <td class="n hide-sm">${esc(t.conf || "–")}</td><td class="n">${t.ppg ? t.ppg.toFixed(1) : "–"}</td><td class="n hide-sm">${t.tpa ? t.tpa.toFixed(1) : "–"}</td>
     <td class="l">${t.top ? `${esc(t.top.name)} <span class="dim" style="color:var(--muted)">${fmt("ppg", t.top.ppg)}</span>` : ""}</td>
-    <td class="l">${t.note ? `<span class="chip">${esc(t.note)}</span>` : ""}</td></tr>`).join("");
+    <td class="l hide-sm">${t.note ? `<span class="chip">${esc(t.note)}</span>` : ""}</td></tr>`).join("");
 }
 $("#stable thead").addEventListener("click", e => { const th = e.target.closest("th"); if (!th || !th.dataset.k) return; if (sSort.k === th.dataset.k) sSort.d *= -1; else sSort = {k: th.dataset.k, d: -1}; renderSeasonTable(); });
 $("#stable tbody").addEventListener("click", e => { const tr = e.target.closest("tr"); if (tr?.dataset.id) location.hash = "p-" + tr.dataset.id; });
@@ -693,8 +762,10 @@ $("#stable tbody").addEventListener("click", e => { const tr = e.target.closest(
 function drawHist() {
   const m = $("#hmetric [aria-pressed=true]").dataset.m;
   const svg = $("#hist"); svg.innerHTML = "";
-  const W = 1100, H = 340, M = {t: 34, r: 16, b: 34, l: 46};
-  svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.style.width = "100%"; svg.style.minWidth = "720px"; svg.style.height = "auto";
+  // draw at the container's real pixel width so text stays 12px on phones
+  const W = Math.max(300, svg.parentElement.clientWidth || 1100), narrow = W < 640;
+  const H = narrow ? 240 : 340, M = {t: 34, r: narrow ? 6 : 16, b: 30, l: narrow ? 38 : 46};
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.style.width = "100%"; svg.style.height = "auto";
   const data = TEAM.filter(t => t[m] != null);
   const x0 = 1947, x1 = 2027, X = yr => M.l + (W - M.l - M.r) * (yr - x0) / (x1 - x0);
   const vmax = m === "winpct" ? 1 : Math.max(...data.map(d => d[m])) * 1.08;
@@ -707,11 +778,11 @@ function drawHist() {
   eras.filter(e => e.c).forEach((e, i) => {
     if (i % 2) el("rect", {x: X(e.a), y: M.t, width: X(e.b + 1) - X(e.a), height: H - M.t - M.b, fill: "var(--surface-2)"}, svg);
     const label = e.c.endsWith("Jr.") ? "Arseneault Jr." : e.c.includes("Arseneault") ? "Arseneault · The System" : e.c.split(" and ")[0].split(" ").pop();
-    if (e.b - e.a >= 3) el("text", {x: X(e.a) + 4, y: M.t - 8, "font-size": 11}, svg).textContent = label;
+    if (e.b - e.a >= (narrow ? 12 : 3)) el("text", {x: X(e.a) + 4, y: M.t - 8, "font-size": 11}, svg).textContent = label;
   });
   const g = el("g", {class: "grid"}, svg);
   tk.forEach(t => { el("line", {x1: M.l, x2: W - M.r, y1: Y(t), y2: Y(t)}, g); el("text", {x: M.l - 8, y: Y(t) + 4, "text-anchor": "end"}, svg).textContent = m === "winpct" ? (t * 100) + "%" : t; });
-  for (let yr = 1950; yr <= 2020; yr += 10) el("text", {x: X(yr + .5), y: H - 10, "text-anchor": "middle"}, svg).textContent = `${yr}`;
+  for (let yr = 1950; yr <= 2020; yr += narrow ? 20 : 10) el("text", {x: X(yr + .5), y: H - 10, "text-anchor": "middle"}, svg).textContent = `${yr}`;
   if (m === "winpct") el("line", {x1: M.l, x2: W - M.r, y1: Y(.5), y2: Y(.5), stroke: "var(--muted)", "stroke-dasharray": "3 4"}, svg);
   // bars per season
   const bw = (W - M.l - M.r) / (x1 - x0) - 2;
@@ -786,8 +857,9 @@ function drawSeasons() {
 function drawScatter() {
   const kx = $("#sx").value, ky = $("#sy").value, svg = $("#scatter");
   svg.innerHTML = "";
-  const W = 1100, H = 460, M = {t: 16, r: 20, b: 46, l: 58};
-  svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.style.width = "100%"; svg.style.minWidth = "640px"; svg.style.height = "auto";
+  const W = Math.max(300, svg.parentElement.clientWidth || 1100), narrow = W < 640;
+  const H = narrow ? 340 : 460, M = {t: 16, r: narrow ? 8 : 20, b: 46, l: narrow ? 50 : 58};
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.style.width = "100%"; svg.style.height = "auto";
   const pts = P.filter(p => (p.career.gp || 0) >= 15 && cval(p, kx) != null && cval(p, ky) != null);
   const xs = pts.map(p => cval(p, kx)), ys = pts.map(p => cval(p, ky));
   const pad = (a, b) => { const s = (b - a) || 1; return [a - s * .04, b + s * .06]; };
@@ -798,7 +870,7 @@ function drawScatter() {
   const g = el("g", {class: "grid"}, svg);
   const tf = (k, t) => STATS[k].pct ? t.toFixed(3).replace(/^0/, "") : k === "grad_year" ? t : (+t.toFixed(2)).toLocaleString();
   ticks(ya, yb, 6).forEach(t => { el("line", {x1: M.l, x2: W - M.r, y1: Y(t), y2: Y(t)}, g); el("text", {x: M.l - 8, y: Y(t) + 4, "text-anchor": "end"}, svg).textContent = tf(ky, t); });
-  ticks(xa, xb, 8).forEach(t => { el("line", {x1: X(t), x2: X(t), y1: M.t, y2: H - M.b, opacity: .5}, g); el("text", {x: X(t), y: H - M.b + 18, "text-anchor": "middle"}, svg).textContent = tf(kx, t); });
+  ticks(xa, xb, narrow ? 4 : 8).forEach(t => { el("line", {x1: X(t), x2: X(t), y1: M.t, y2: H - M.b, opacity: .5}, g); el("text", {x: X(t), y: H - M.b + 18, "text-anchor": "middle"}, svg).textContent = tf(kx, t); });
   el("text", {x: (M.l + W - M.r) / 2, y: H - 6, "text-anchor": "middle", class: "lbl-strong"}, svg).textContent = STATS[kx].n;
   el("text", {x: 14, y: (M.t + H - M.b) / 2, "text-anchor": "middle", transform: `rotate(-90 14 ${(M.t + H - M.b) / 2})`, class: "lbl-strong"}, svg).textContent = STATS[ky].n;
   const dots = pts.map(p => ({p, x: X(cval(p, kx)), y: Y(cval(p, ky))}));
@@ -808,7 +880,7 @@ function drawScatter() {
   [...dots].sort((a, b) => a.y - b.y).slice(0, 8).forEach(d => {
     const w = d.p.name.length * 6.6, right = d.x + 10 + w < W - M.r;
     const x0 = right ? d.x + 9 : d.x - 9 - w, box = {a: x0 - 2, b: x0 + w + 2, t: d.y - 10, u: d.y + 6};
-    if (placed.length >= 5 || placed.some(q => box.a < q.b && box.b > q.a && box.t < q.u && box.u > q.t)) return;
+    if (placed.length >= (narrow ? 3 : 5) || placed.some(q => box.a < q.b && box.b > q.a && box.t < q.u && box.u > q.t)) return;
     placed.push(box);
     el("text", {x: right ? d.x + 9 : d.x - 9, y: d.y + 4, "text-anchor": right ? "start" : "end", class: "lbl-strong", "font-size": 12}, svg).textContent = d.p.name;
   });
@@ -861,8 +933,8 @@ function drawOcBars() {
   list.forEach(o => cats[o.category] = (cats[o.category] || 0) + 1);
   const rows = Object.entries(cats).sort((a, b) => b[1] - a[1]);
   const svg = $("#ocbars"); svg.innerHTML = "";
-  const rowH = 30, W = 760, L = 200, H = rows.length * rowH + 8;
-  svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.style.width = "100%"; svg.style.maxWidth = W + "px"; svg.style.minWidth = "420px"; svg.style.height = "auto";
+  const rowH = 30, W = Math.min(760, Math.max(300, svg.parentElement.clientWidth || 760)), L = Math.min(200, Math.round(W * .45)), H = rows.length * rowH + 8;
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.style.width = "100%"; svg.style.maxWidth = W + "px"; svg.style.height = "auto";
   const max = Math.max(...rows.map(r => r[1]));
   rows.forEach(([c, n], i) => {
     const y = i * rowH + 4, w = (W - L - 50) * n / max;
