@@ -1,0 +1,750 @@
+[
+ {
+  "id": "jacquesgodard",
+  "name": "Jacques Godard",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "owentheus",
+  "name": "Owen Theus",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "jackruhanen",
+  "name": "Jack Ruhanen",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "mozethurmgreene",
+  "name": "Moze Thurmgreene",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "morganwalser",
+  "name": "Morgan Walser",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "willdubow",
+  "name": "Will Dubow",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "jakebenhart",
+  "name": "Jake Benhart",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "reggiebynum",
+  "name": "Reggie Bynum",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "mattjasaitis",
+  "name": "Matt Jasaitis",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "mikeporter",
+  "name": "Mike Porter",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "anthonylamacchia",
+  "name": "Anthony LaMacchia",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "evanjohnson",
+  "name": "Evan Johnson",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "jackadams",
+  "name": "Jack Adams",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "xanderstrek",
+  "name": "Xander Strek",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "tylerbrotz",
+  "name": "Tyler Brotz",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "pjmahaffey",
+  "name": "P.J. Mahaffey",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "patricklaine",
+  "name": "Patrick Laine",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "brockmartinez",
+  "name": "Brock Martinez",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "chrismitros",
+  "name": "Chris Mitros",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "anthonyfynn",
+  "name": "Anthony Fynn",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "lukeflockerzi",
+  "name": "Luke Flockerzi",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "andrewchoquette",
+  "name": "Andrew Choquette",
+  "status": "found",
+  "category": "Business/Finance",
+  "headline": "Deputy Chief Investment Officer, Washington University Investment Management Company",
+  "details": "Economics graduate of Grinnell ('00) with an MBA from Northwestern's Kellogg School; served as Grinnell College's Director of Investments from 2014 and was named interim chief investment officer in 2017. Joined WashU's investment management company in 2018, where he is listed as Deputy Chief Investment Officer.",
+  "pro_career": null,
+  "sources": [
+   {
+    "title": "Special Campus Memo: Andrew Choquette '00 Named Interim Chief Investment Officer",
+    "url": "https://www.grinnell.edu/news/special-campus-memo-andrew-choquette-00-named-interim-chief-investment-officer"
+   },
+   {
+    "title": "Andrew Choquette - WashU Investment Management Company",
+    "url": "https://endowment.wustl.edu/?p=377"
+   },
+   {
+    "title": "Grinnell College names interim chief investment officer",
+    "url": "https://www.thetrustedinsight.com/investment-news/grinnell-college-names-interim-chief-investment-officer-20170928026/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "justinkinney",
+  "name": "Justin Kinney",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "troydougherty",
+  "name": "Troy Dougherty",
+  "status": "found",
+  "category": "Other",
+  "headline": "Hall of Fame quarterback; later played semi-pro football",
+  "details": "A Troy Dougherty is in the Grinnell College Athletics Hall of Fame (inducted 2007) as a record-setting quarterback who led NCAA Division III in passing efficiency in 1998; he later earned a graduate degree at Iowa State and played semi-pro football for the Madison Lionz (2003-06). The Hall of Fame lists him as class of 2000, which doesn't quite match the basketball seasons, so the match isn't certain.",
+  "pro_career": null,
+  "sources": [
+   {
+    "title": "Grinnell College Athletics Hall of Fame - Troy Dougherty",
+    "url": "https://pioneers.grinnell.edu/honors/grinnell-college-athletics-hall-of-fame/troy-dougherty/11"
+   },
+   {
+    "title": "Troy Dougherty Midwest Conference Top 100 honoree",
+    "url": "https://pioneers.grinnell.edu/news/2021/4/12/football-troy-dougherty-midwest-conference-top-100-honoree.aspx"
+   }
+  ],
+  "confidence": "low"
+ },
+ {
+  "id": "jasonschubert",
+  "name": "Jason Schubert",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "jackhand",
+  "name": "Jack Hand",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "jimmywilliams",
+  "name": "Jimmy Williams",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "tymcguire",
+  "name": "Ty McGuire",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "bradweems",
+  "name": "Brad Weems",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "benwallace",
+  "name": "Ben Wallace",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "scotttroxel",
+  "name": "Scott Troxel",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "ericwhitaker",
+  "name": "Eric Whitaker",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "ericgiles",
+  "name": "Eric Giles",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "stevegalster",
+  "name": "Steve Galster",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "paulcommins",
+  "name": "Paul Commins",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "philguttman",
+  "name": "Phil Guttman",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "peterschumacher",
+  "name": "Peter Schumacher",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "peterwalker",
+  "name": "Peter Walker",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "royshepard",
+  "name": "Roy Shepard",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "chrisnorthrop",
+  "name": "Chris Northrop",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "billbadgio",
+  "name": "Bill Badgio",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "jefffallon",
+  "name": "Jeff Fallon",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "paulcrane",
+  "name": "Paul Crane",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "davewopat",
+  "name": "Dave Wopat",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "tedcardwell",
+  "name": "Ted Cardwell",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "wendelltaylor",
+  "name": "Wendell Taylor",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "quintonphea",
+  "name": "Quinton Phea",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "garyduke",
+  "name": "Gary Duke",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "henrywingate",
+  "name": "Henry Wingate",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "samcarrell",
+  "name": "Sam Carrell",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "tedrisser",
+  "name": "Ted Risser",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "jimrhodes",
+  "name": "Jim Rhodes",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "tomlandsberg",
+  "name": "Tom Landsberg",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "rayhorton",
+  "name": "Ray Horton",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "bobchubrich",
+  "name": "Bob Chubrich",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "leemoses",
+  "name": "Lee Moses",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "robertmcjimsey",
+  "name": "Robert McJimsey",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "rogersoderberg",
+  "name": "Roger Soderberg",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "mikegoodrich",
+  "name": "Mike Goodrich",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "donhager",
+  "name": "Don Hager",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "jimkingland",
+  "name": "Jim Kingland",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "davenorris",
+  "name": "Dave Norris",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "waltpokoj",
+  "name": "Walt Pokoj",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "chuckbiermann",
+  "name": "Chuck Biermann",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "mcmurray",
+  "name": "McMurray",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "gadient",
+  "name": "Gadient",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ }
+]

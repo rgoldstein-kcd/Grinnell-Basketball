@@ -1,12 +1,13 @@
 """Merge researched outcome files + Hall of Fame bio findings into data/outcomes.json.
 Usage: python3 scripts/merge_outcomes.py outcomes0.json outcomes1.json ..."""
-import json, sys
+import json, re, sys
 ids = {p["id"] for p in json.load(open("data/players.json"))}
 out = {}
 researched = set()
 for f in sys.argv[1:]:
     for o in json.load(open(f)):
-        researched.add(o["id"])
+        if not re.search(r"not (yet )?(researched|searched)|budget", (o.get("details") or "") + (o.get("headline") or ""), re.I):
+            researched.add(o["id"])
         if o.get("status") != "found" or o.get("category") in ("Unknown",):
             continue
         out[o["id"]] = {k: o.get(k) for k in ("category", "headline", "details", "pro_career", "sources", "confidence")}
@@ -43,6 +44,17 @@ out["jacktaylor"] = jt
 missing = [k for k in out if k not in ids]
 for k in missing:
     print("dropping unknown id", k); out.pop(k)
+# Troy Dougherty: football Hall of Famer; his basketball seasons (1994-95, 1997-98) match the bio's
+# first year plus "two-year break", so the identity is solid
+out["troydougherty"] = dict(category="Education/Academia", headline="Hall of Fame QB; semi-pro football MVP; athletics at BYU-Idaho",
+   details="Grinnell Hall of Famer for football (1998 D-III first-team All-America quarterback) who also played two basketball seasons. Played semi-pro football for the Madison Lionz (league MVP 2003 and 2006), earned an M.Ed. in athletic administration from Iowa State, and helped launch the BYU-Idaho Football League.",
+   pro_career=None, sources=[hof("troy-dougherty/11", "Troy Dougherty")], confidence="high")
+# players who left for Division I programs rather than a post-college career
+for k in ("harrisdar", "braedonbayer"):
+    if k in out:
+        out[k]["category"] = "Transferred"
+# identity tie too weak (only a local hospital internship, no link to the college)
+out.pop("brianmcmanamy", None)
 for k in ("nicklundy", "gabegarcia"):  # "current player" with nothing further to report
     out.pop(k, None)
 researched |= set(out)

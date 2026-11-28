@@ -36,7 +36,7 @@ Post-college outcomes (`data/outcomes.json`) cover about 120 players: the top ca
 
 ```sh
 scripts/fetch.sh /path/to/raw   # downloads pages, then runs build_data.py, fetch_headshots.py, build_snapshot.py
-python3 scripts/merge_outcomes.py research/*.json   # merge outcome research (research/ holds the raw findings)
+python3 scripts/merge_outcomes.py research/round*.json   # merge outcome research (research/ holds the raw findings)
 ```
 
 Requires `python3` with `beautifulsoup4`, `lxml` and `Pillow`, plus `pdftotext` (poppler-utils).

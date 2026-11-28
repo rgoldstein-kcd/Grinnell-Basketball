@@ -1,0 +1,755 @@
+[
+ {
+  "id": "harrisdar",
+  "name": "Harris Dar",
+  "status": "found",
+  "category": "Other",
+  "headline": "Transferred to Stephen F. Austin (NCAA Division I)",
+  "details": "After one season at Grinnell (MWC Performer of the Week, Dec. 2024), he transferred to Stephen F. Austin, where he is listed as a sophomore guard on the 2025-26 roster.",
+  "pro_career": null,
+  "sources": [
+   {
+    "title": "2025-26 Men's Basketball Roster - Harris Dar (SFA)",
+    "url": "https://sfajacks.com/sports/mens-basketball/roster/harris-dar/7405"
+   },
+   {
+    "title": "Harris Dar - RealGM",
+    "url": "https://basketball.realgm.com/player/Harris-Dar/Summary/238151"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "dillongestring",
+  "name": "Dillon Gestring",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "andrewright",
+  "name": "Andre Wright",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "tatemclean",
+  "name": "Tate McLean",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "christianbrookens",
+  "name": "Christian Brookens",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "derekjones",
+  "name": "Derek Jones",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "noahjacobson",
+  "name": "Noah Jacobson",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "antmoynihan",
+  "name": "Ant Moynihan",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "dannythomas",
+  "name": "Danny Thomas",
+  "status": "found",
+  "category": "Coaching",
+  "headline": "College basketball assistant coach at St. Thomas University",
+  "details": "Transferred from Grinnell to North Central College (Ill.), where he graduated, then went into coaching, including a graduate assistant role and joining the St. Thomas University men's basketball staff.",
+  "pro_career": null,
+  "sources": [
+   {
+    "title": "Daniel Thomas - St. Thomas University Men's Basketball Coaching Staff",
+    "url": "https://stubobcats.com/sports/mens-basketball/roster/coaches/daniel-thomas/774"
+   },
+   {
+    "title": "Sunday Slam: Prospect Grad Thomas Worked Overtime as Coach in Epic Maine Battle",
+    "url": "https://martymaciaszek.substack.com/p/sunday-slam-prospect-grad-thomas"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "jamespage",
+  "name": "James Page",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "ryandavis",
+  "name": "Ryan Davis",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "hayesgardner",
+  "name": "Hayes Gardner",
+  "status": "found",
+  "category": "Media/Arts",
+  "headline": "Business reporter at The Baltimore Banner",
+  "details": "Journalist who joined The Baltimore Banner as a business reporter in 2024 after working as an enterprise writer at The Baltimore Sun and at the Louisville Courier-Journal, where his team was a 2021 Pulitzer Prize finalist.",
+  "pro_career": null,
+  "sources": [
+   {
+    "title": "Baltimore Banner hires Gardner as a biz reporter - Talking Biz News",
+    "url": "https://talkingbiznews.com/media-news/baltimore-banner-hires-gardner-as-a-biz-reporter/"
+   },
+   {
+    "title": "Hayes Gardner - Grinnell roster profile",
+    "url": "https://pioneers.grinnell.edu/roster.aspx?rp_id=1704"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "marquesvaldez",
+  "name": "Marques Valdez",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "kaleknisley",
+  "name": "Kale Knisley",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "johnbruns",
+  "name": "John Bruns",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "ahmedidrissa",
+  "name": "Ahmed Idrissa",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "joefox",
+  "name": "Joe Fox",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "jackkennedy",
+  "name": "Jack Kennedy",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "maxbauer",
+  "name": "Max Bauer",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "wesbarber",
+  "name": "Wes Barber",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "adrianbirdwell",
+  "name": "Adrian Birdwell",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "jeffersonbishop",
+  "name": "Jefferson Bishop",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "petarklaesch",
+  "name": "Petar Klaesch",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "ariskarakalos",
+  "name": "Aris Karakalos",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "kevinrennert",
+  "name": "Kevin Rennert",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "jameshall",
+  "name": "James Hall",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "ajzimmerman",
+  "name": "A.J. Zimmerman",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "mikepatterson",
+  "name": "Mike Patterson",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "scottwhipple",
+  "name": "Scott Whipple",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "scottmuskin",
+  "name": "Scott Muskin",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "jimguest",
+  "name": "Jim Guest",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "davenelson",
+  "name": "Dave Nelson",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "kencoyle",
+  "name": "Ken Coyle",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "johnkispert",
+  "name": "John Kispert",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "abelsmith",
+  "name": "Abel Smith",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "curtpabst",
+  "name": "Curt Pabst",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "tonywhitaker",
+  "name": "Tony Whitaker",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "jeffgreenberg",
+  "name": "Jeff Greenberg",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "mattmiller",
+  "name": "Matt Miller",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "joekingma",
+  "name": "Joe Kingma",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "jonchazen",
+  "name": "Jon Chazen",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "markblanchard",
+  "name": "Mark Blanchard",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "jimcasey",
+  "name": "Jim Casey",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "tomgrauman",
+  "name": "Tom Grauman",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "jimbriles",
+  "name": "Jim Briles",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "jeffjordan",
+  "name": "Jeff Jordan",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "brucebonnewell",
+  "name": "Bruce Bonnewell",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "donpeterson",
+  "name": "Don Peterson",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "ralphchristensen",
+  "name": "Ralph Christensen",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "davedonahoo",
+  "name": "Dave Donahoo",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "dicklovell",
+  "name": "Dick Lovell",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "tombuchholtz",
+  "name": "Tom Buchholtz",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "philcoons",
+  "name": "Phil Coons",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "rayrogers",
+  "name": "Ray Rogers",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "sennbrown",
+  "name": "Senn Brown",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "daviddelong",
+  "name": "David DeLong",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "rollandroegge",
+  "name": "Rolland Roegge",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "arminscharfe",
+  "name": "Armin Scharfe",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "vicrampelberg",
+  "name": "Vic Rampelberg",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "johnyoung",
+  "name": "John Young",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "gardinerdutton",
+  "name": "Gardiner Dutton",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "dougfreyder",
+  "name": "Doug Freyder",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "georgewhitehill",
+  "name": "George Whitehill",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "wright",
+  "name": "Wright",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "kaltwasser",
+  "name": "Kaltwasser",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "id": "evenson",
+  "name": "Evenson",
+  "status": "unknown",
+  "category": "Unknown",
+  "headline": "",
+  "details": "Not searched: the shared web-search budget ran out before this player.",
+  "pro_career": null,
+  "sources": [],
+  "confidence": "low"
+ }
+]

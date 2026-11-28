@@ -507,7 +507,7 @@ function openPlayer(id, push = true) {
   } else if (p.active) {
     oc = `<p class="empty">On the current ${esc(SNAP?.season || "")} roster.</p>`;
   } else {
-    oc = `<p class="empty">${RESEARCHED.has(id) ? "We searched public sources and couldn't confirm what he did after Grinnell." : "Not researched yet. Post-college research so far covers the program's top scorers and Hall of Fame members."}</p>`;
+    oc = `<p class="empty">${RESEARCHED.has(id) ? "We searched public sources and couldn't confirm what he did after Grinnell." : "Not researched yet."}</p>`;
   }
   const rowsH = seasons.map(s => {
     const e = p.seasons[s], st = e.stats || {}, team = SEASONS[s] || {};
@@ -835,7 +835,7 @@ let ocFilter = "";
 function initAfter() {
   const list = Object.entries(OUT).filter(([, o]) => o.category !== "Current Player");
   const pro = list.filter(([, o]) => o.pro_career).length;
-  $("#after-sub").textContent = `${list.length} former players with a confirmed post-Grinnell career, ${pro} of whom played professionally. Research so far covers ${RESEARCHED.size} players: the top career scorers, standout single seasons and Hall of Fame members. Each entry links to its sources, and anything below high confidence is labeled.`;
+  $("#after-sub").textContent = `${list.length} former players with a documented path after Grinnell, ${pro} of whom played professional basketball. We've searched public sources for ${RESEARCHED.size} of ${P.length} players so far; an entry appears only when a source ties the person to Grinnell. Each links to its sources, and anything below high confidence is labeled.`;
   const cats = {};
   list.forEach(([, o]) => cats[o.category] = (cats[o.category] || 0) + 1);
   const order = Object.entries(cats).sort((a, b) => b[1] - a[1]).map(([c]) => c);
